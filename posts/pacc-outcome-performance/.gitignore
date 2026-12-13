@@ -1,0 +1,9 @@
+# participant-level data and derived objects: local rendering only
+*.rdata
+*.RData
+*.rds
+*_cache/
+*_files/
+# knitr figure output (the rendered site in docs/ carries the figures)
+*-1.png
+*-1.pdf
