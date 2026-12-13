@@ -30,7 +30,13 @@ San Diego, CA 92121
 
 ## About
 
-Michael Donohue is Professor of Neurology at the Keck School of Medicine and Associate Director of Biostatistics at the Epstein Family Alzheimer’s Therapeutic Research Institute (ATRI). He received his PhD in Mathematics from the University of California, San Diego. Dr. Donohue applies novel statistical methods to data from natural history studies and clinical trials to better understand the multivariate course of markers of Alzheimer’s progression, and design innovative clinical trials to prevent or slow the progression of disease. He has studied the risk of cognitive decline associated with elevated brain amyloid in cognitively normal individuals; and helped design the first intervention in asymptomatic Alzheimer’s, the Anti-Amyloid Treatment for Asymptomatic Alzheimer’s (the A4 Study; in collaboration with Eli Lilly), and its primary outcome measure, the Preclinical Alzheimer Cognitive Composite. He has been awarded grants to develop innovative statistical approaches for Alzheimer’s from the National Institute on Aging; the Alzheimer’s Association, Michael J. Fox Foundation, and W. Garfield Weston Foundation; and the Clinical and Translation Research Institute of the University of California, San Diego
+I am Professor of Neurology at the Keck School of Medicine of USC, Associate Director of Biostatistics at the USC Epstein Family Alzheimer’s Therapeutic Research Institute (ATRI), and Co-Lead of the Biostatistics Unit of the Alzheimer’s Clinical Trial Consortium (ACTC). I received my PhD in Mathematics from the University of California, San Diego.
+
+My research focuses on statistical methods for understanding Alzheimer’s disease progression and improving clinical trials. I work with longitudinal cognitive and biomarker data to model disease trajectories, predict cognitive decline, and inform the design and analysis of trials aimed at preventing or slowing disease progression. My methodological interests include mixed-effects models, missing data, clinical trial design, and evaluation of predictive models.
+
+I have contributed to clinical trials and observational studies including the Alzheimer’s Disease Neuroimaging Initiative (ADNI), the Anti-Amyloid Treatment in Asymptomatic Alzheimer’s Disease (A4) Study, and the AHEAD 3–45 Study. I also helped develop the Preclinical Alzheimer Cognitive Composite (PACC), the primary outcome measure for A4.
+
+My current interests include blood-based biomarkers, prediction of cognitive impairment, and methods for assessing what biomarkers can tell us about an individual’s disease course.
 
 ## Principal Research Interests
 
