@@ -1,0 +1,20 @@
+---
+title: "About"
+description: "Michael C. Donohue's research in biostatistics, Alzheimer's disease progression, and clinical trials."
+---
+
+![Michael C. Donohue](mdonohue.jpg){width="150"}
+
+I am Professor of Neurology at the Keck School of Medicine of USC, Associate Director of Biostatistics at the [USC Epstein Family Alzheimer's Therapeutic Research Institute (ATRI)](https://atri.usc.edu/), and Co-Lead of the Biostatistics Unit of the [Alzheimer's Clinical Trial Consortium (ACTC)](https://www.actcinfo.org/). I received my PhD in Mathematics from the University of California, San Diego.
+
+My research focuses on statistical methods for understanding Alzheimer's disease progression and improving clinical trials. I work with longitudinal cognitive and biomarker data to model disease trajectories, predict cognitive decline, and inform the design and analysis of trials aimed at preventing or slowing disease progression. My methodological interests include mixed-effects models, missing data, clinical trial design, and evaluation of predictive models.
+
+I have contributed to clinical trials and observational studies including the [Alzheimer's Disease Neuroimaging Initiative (ADNI)](https://adni.loni.usc.edu/), the Anti-Amyloid Treatment in Asymptomatic Alzheimer's Disease (A4) Study, and the AHEAD 3–45 Study. I also helped develop the Preclinical Alzheimer Cognitive Composite (PACC), the primary outcome measure for A4.
+
+My current interests include blood-based biomarkers, prediction of cognitive impairment, and methods for assessing what biomarkers can tell us about an individual's disease course.
+
+## Contact and links
+
+- [Email](mailto:mdonohue@usc.edu)
+- [GitHub](https://github.com/mcdonohue)
+- [Publications](https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/)

@@ -1,13 +1,17 @@
 ---
 title: "GLS, MMRM, and Missing Data"
 date: "2013-05-06"
-categories: [GLS, MMRM, mixed-effects, lme, nlme, R]
-summary: Fitting MMRM in R with missing data.
+categories:
+- Longitudinal models
+- Missing data
+- R and software
+
+description: Why an explicit visit index matters for an unstructured correlation model in nlme, especially when visits are missing.
 ---
 
 # The issue
 
-The `gls` routine in the `nlme` package is sensitive to the data order when using `corCompSymm`, particularly when data is missing. This is alluded to in the `corCompSymm` documentation. Below are some examples. 
+When `gls` in the `nlme` package uses `corSymm(form = ~ 1 | Subject)`, correlations are indexed by observation order within each subject. With missing visits, observation order can differ from the intended visit index. Below are examples and a fix using an explicit integer visit index; see the [`corSymm` documentation](https://stat.ethz.ch/R-manual/R-devel/library/nlme/html/corSymm.html). 
 
 ## No missingness
 

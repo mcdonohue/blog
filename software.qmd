@@ -1,0 +1,38 @@
+---
+title: "Software & Code"
+description: "R software, methodological examples, and companion code for Alzheimer's disease research and clinical trials."
+---
+
+## longpower
+
+The **longpower** R package provides power and sample-size calculations for longitudinal studies, including mixed-effects models, generalized least squares, and generalized estimating equations.
+
+[CRAN and documentation](https://CRAN.R-project.org/package=longpower) · [Source code](https://github.com/mcdonohue/longpower) · [Worked example](posts/gls-mmrm-power/index.qmd)
+
+## Companion analyses
+
+### Evaluating biomarker clocks
+
+An evaluation of prognostic claims based on plasma p-tau217 clocks, with code for examining the contribution of shared age components and study design.
+
+[Read the post](posts/design-artifacts/index.qmd) · [Source files](https://github.com/mcdonohue/blog/tree/main/posts/design-artifacts)
+
+### Comparing outcomes in preclinical Alzheimer's disease trials
+
+A biomarker-tilted resampling framework for comparing cognitive and clinical outcomes using A4 data. The post describes the data-access requirements and includes the analysis code.
+
+[Read the post](posts/pacc-outcome-performance/index.qmd) · [Source files](https://github.com/mcdonohue/blog/tree/main/posts/pacc-outcome-performance)
+
+## Tutorials
+
+- [Constrained and unconstrained longitudinal data analysis](posts/constrained-longitudinal-data-analysis/index.qmd)
+- [Covariates and power](posts/covariates-and-power/index.qmd)
+- [GLS, MMRM, and missing data](posts/gls-mmrm-missing-data/index.qmd)
+
+## Earlier work
+
+**grace** uses Alternating Conditional Expectation to estimate long-term multivariate growth curves from short-term observations with unknown relative observation times.
+
+[Read the overview and view the animations](posts/grace/index.qmd)
+
+The source for the site and its posts is available in the [blog repository](https://github.com/mcdonohue/blog).

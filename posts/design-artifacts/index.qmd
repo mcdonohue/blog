@@ -1,6 +1,6 @@
 ---
 title: "Predicting the age of Alzheimer's symptom onset from a blood test: evaluating a prognostic claim"
-description: "Plasma p-tau217 'clock' predictions of symptom onset owe their accuracy to age shared between predictor and outcome, not to the biomarker. Companion code for Insel & Donohue (medRxiv 2026)."
+description: An evaluation of plasma p-tau217 clock predictions, separating biomarker information from shared age components and study-design constraints.
 
 prefer-html: true
 always_allow_html: true
@@ -24,6 +24,10 @@ format:
     geometry:
       - margin=1in
   docx: default
+date: '2026-03-25'
+categories:
+- Biomarkers and prediction
+- Longitudinal models
 ---
 
 **Philip S. Insel**^1^\* and **Michael C. Donohue**^2^

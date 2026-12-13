@@ -7,8 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2016-10-21">
+<meta name="description" content="Simulation comparisons of constrained longitudinal analysis, unconstrained models, and baseline-adjusted analyses in randomized trials.">
 
-<title>Constrained vs unconstrained longitudinal data analysis – MC Donohue</title>
+<title>Constrained vs unconstrained longitudinal data analysis – Michael C. Donohue</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -76,7 +77,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-f59cc608e70ce16b384b3e6fc30ca698.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e9107cd1d46477dfac17b7c00cc0fc18.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -109,7 +110,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -117,7 +118,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">MC Donohue</span>
+    <span class="navbar-title">Michael C. Donohue</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -128,7 +129,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../index.html"> 
-<span class="menu-text">-</span></a>
+<span class="menu-text">Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../software.html"> 
+<span class="menu-text">Software &amp; Code</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mcdonohue/blog"> <i class="bi bi-github" role="img" aria-label="Blog source on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img" aria-label="Subscribe to the RSS feed">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -141,16 +166,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Constrained vs unconstrained longitudinal data analysis</h1>
-                                <div class="quarto-categories">
-                <div class="quarto-category">mixed-effects</div>
-                <div class="quarto-category">lme</div>
-                <div class="quarto-category">nlme</div>
-                <div class="quarto-category">R</div>
-                <div class="quarto-category">constrained longitudinal data analysis</div>
-                <div class="quarto-category">power</div>
-                <div class="quarto-category">simulation</div>
-                <div class="quarto-category">pre-post</div>
+      <div class="quarto-title-block"><div><h1 class="title">Constrained vs unconstrained longitudinal data analysis</h1><button type="button" class="btn code-tools-button dropdown-toggle" id="quarto-code-tools-menu" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi"></i> Code</button><ul class="dropdown-menu dropdown-menu-end" aria-labelelledby="quarto-code-tools-menu"><li><a id="quarto-show-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Show All Code</a></li><li><a id="quarto-hide-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Hide All Code</a></li><li><hr class="dropdown-divider"></li><li><a id="quarto-view-source" class="dropdown-item" href="javascript:void(0)" role="button">View Source</a></li></ul></div></div>
+                  <div>
+        <div class="description">
+          Simulation comparisons of constrained longitudinal analysis, unconstrained models, and baseline-adjusted analyses in randomized trials.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">Longitudinal models</div>
+                <div class="quarto-category">Trial design and power</div>
+                <div class="quarto-category">R and software</div>
               </div>
                   </div>
   </div>
@@ -173,7 +198,42 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#constrained-longitudinal-data-analysis" id="toc-constrained-longitudinal-data-analysis" class="nav-link active" data-scroll-target="#constrained-longitudinal-data-analysis">Constrained Longitudinal Data Analysis</a>
+  <ul class="collapse">
+  <li><a href="#packages-used" id="toc-packages-used" class="nav-link" data-scroll-target="#packages-used">Packages used</a></li>
+  </ul></li>
+  <li><a href="#pre-post-design-with-two-repeated-measures-simulated-via-random-intercept-model" id="toc-pre-post-design-with-two-repeated-measures-simulated-via-random-intercept-model" class="nav-link" data-scroll-target="#pre-post-design-with-two-repeated-measures-simulated-via-random-intercept-model">Pre-post design with two repeated measures simulated via random intercept model</a>
+  <ul class="collapse">
+  <li><a href="#simulation-settings" id="toc-simulation-settings" class="nav-link" data-scroll-target="#simulation-settings">Simulation settings</a></li>
+  <li><a href="#analytic-calculations" id="toc-analytic-calculations" class="nav-link" data-scroll-target="#analytic-calculations">Analytic calculations</a></li>
+  <li><a href="#set-up-data-for-simulation" id="toc-set-up-data-for-simulation" class="nav-link" data-scroll-target="#set-up-data-for-simulation">Set up data for simulation</a></li>
+  <li><a href="#simulate" id="toc-simulate" class="nav-link" data-scroll-target="#simulate">Simulate</a></li>
+  <li><a href="#simulated-power-results" id="toc-simulated-power-results" class="nav-link" data-scroll-target="#simulated-power-results">Simulated power results (%)</a></li>
+  </ul></li>
+  <li><a href="#four-repeated-measures-simulated-via-random-slope-model" id="toc-four-repeated-measures-simulated-via-random-slope-model" class="nav-link" data-scroll-target="#four-repeated-measures-simulated-via-random-slope-model">Four repeated measures simulated via random slope model</a>
+  <ul class="collapse">
+  <li><a href="#simulation-settings-1" id="toc-simulation-settings-1" class="nav-link" data-scroll-target="#simulation-settings-1">Simulation settings</a></li>
+  <li><a href="#analytic-calculations-1" id="toc-analytic-calculations-1" class="nav-link" data-scroll-target="#analytic-calculations-1">Analytic calculations</a></li>
+  <li><a href="#set-up-data-for-simulation-1" id="toc-set-up-data-for-simulation-1" class="nav-link" data-scroll-target="#set-up-data-for-simulation-1">Set up data for simulation</a></li>
+  <li><a href="#simulate-1" id="toc-simulate-1" class="nav-link" data-scroll-target="#simulate-1">Simulate</a></li>
+  <li><a href="#simulated-power-results-1" id="toc-simulated-power-results-1" class="nav-link" data-scroll-target="#simulated-power-results-1">Simulated power results (%)</a></li>
+  </ul></li>
+  <li><a href="#pre-post-design-simulated-with-fixed-variance-of-pre-post-difference-and-various-pre-post-correlations" id="toc-pre-post-design-simulated-with-fixed-variance-of-pre-post-difference-and-various-pre-post-correlations" class="nav-link" data-scroll-target="#pre-post-design-simulated-with-fixed-variance-of-pre-post-difference-and-various-pre-post-correlations">Pre-post design simulated with fixed variance of pre-post difference and various pre-post correlations</a>
+  <ul class="collapse">
+  <li><a href="#simulation-settings-2" id="toc-simulation-settings-2" class="nav-link" data-scroll-target="#simulation-settings-2">Simulation settings</a></li>
+  <li><a href="#analytic-calculations-2" id="toc-analytic-calculations-2" class="nav-link" data-scroll-target="#analytic-calculations-2">Analytic calculations</a></li>
+  <li><a href="#set-up-data-for-simulation-2" id="toc-set-up-data-for-simulation-2" class="nav-link" data-scroll-target="#set-up-data-for-simulation-2">Set up data for simulation</a></li>
+  <li><a href="#simulate-2" id="toc-simulate-2" class="nav-link" data-scroll-target="#simulate-2">Simulate</a></li>
+  <li><a href="#simulated-power-results-2" id="toc-simulated-power-results-2" class="nav-link" data-scroll-target="#simulated-power-results-2">Simulated power results (%)</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">
 
@@ -187,6 +247,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="packages-used" class="level2">
 <h2 class="anchored" data-anchor-id="packages-used">Packages used</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(longpower)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nlme)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mvtnorm)</span>
@@ -195,6 +257,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(contrast)</span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyr)</span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 </section>
@@ -203,6 +266,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="simulation-settings" class="level2">
 <h2 class="anchored" data-anchor-id="simulation-settings">Simulation settings</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>sigma_residual <span class="ot">&lt;-</span> <span class="dv">1</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>sigma_random_intercept <span class="ot">&lt;-</span> <span class="dv">1</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>sigma_random_slope <span class="ot">&lt;-</span> <span class="dv">0</span></span>
@@ -211,11 +276,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>Beta.null <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.5</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="dv">0</span>)</span>
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">200</span> <span class="co"># per group</span></span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">2</span><span class="sc">*</span>n</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="analytic-calculations" class="level2">
 <h2 class="anchored" data-anchor-id="analytic-calculations">Analytic calculations</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>cov.t <span class="ot">&lt;-</span> <span class="cf">function</span>(t1, t2, sig2.i, sig2.s, cov.s.i){</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>        sig2.i <span class="sc">+</span> t1<span class="sc">*</span>t2<span class="sc">*</span>sig2.s <span class="sc">+</span> (t1<span class="sc">+</span>t2)<span class="sc">*</span>cov.s.i</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>}</span>
@@ -224,6 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> R <span class="sc">+</span> <span class="fu">diag</span>(sigma_residual<span class="sc">^</span><span class="dv">2</span>, m, m)</span>
 <span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="fu">power.t.test</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">sd=</span><span class="fu">sqrt</span>(<span class="dv">2</span><span class="sc">*</span>sigma_random_intercept))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Two-sample t test power calculation 
@@ -237,9 +306,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 NOTE: n is number in *each* group</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lmmpower</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, </span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.e=</span>sigma_residual<span class="sc">^</span><span class="dv">2</span>, <span class="at">sig2.s=</span>sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, </span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.i=</span>sigma_random_intercept, <span class="at">cov.s.i=</span><span class="dv">0</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Longitudinal linear model slope power calculation (Diggle et al 2002, page 29) 
@@ -259,7 +331,10 @@ NOTE: n is number in *each* group</code></pre>
 [1,]    2    1
 [2,]    1    2</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">diggle.linear.power</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, <span class="at">R=</span>R)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Longitudinal linear model slope power calculation (Diggle et al 2002, page 29) 
@@ -284,6 +359,8 @@ NOTE: n is number in *each* group</code></pre>
 <section id="set-up-data-for-simulation" class="level2">
 <h2 class="anchored" data-anchor-id="set-up-data-for-simulation">Set up data for simulation</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> Time, <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">model.matrix</span>(<span class="sc">~</span> id<span class="sc">+</span>trt<span class="sc">*</span>time, <span class="at">data =</span> dd0))</span>
@@ -291,6 +368,7 @@ NOTE: n is number in *each* group</code></pre>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0 <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta)]) <span class="sc">%*%</span> Beta</span>
 <span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0.null <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta.null)]) <span class="sc">%*%</span> Beta.null</span>
 <span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd0, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y0, <span class="at">color=</span>Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -298,6 +376,8 @@ NOTE: n is number in *each* group</code></pre>
 </figure>
 </div>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, </span>
@@ -308,6 +388,7 @@ NOTE: n is number in *each* group</code></pre>
 <span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
 <span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd1, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y, <span class="at">color=</span>Trt, <span class="at">group =</span> id)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -315,9 +396,12 @@ NOTE: n is number in *each* group</code></pre>
 </figure>
 </div>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># unconstrained:</span></span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>fit.LDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>trt<span class="sc">*</span>time, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.LDA)<span class="sc">$</span>tTable)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>                 Value  Std.Error         DF t-value   p-value    
 (Intercept)   0.994529   0.101708 398.000000  9.7783 &lt; 2.2e-16 ***
@@ -327,9 +411,12 @@ trt:time      0.450842   0.137908 398.000000  3.2692  0.001173 **
 ---
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># constrained:</span></span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>fit.cLDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.cLDA)<span class="sc">$</span>tTable)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>                 Value  Std.Error         DF t-value   p-value    
 (Intercept)   0.908353   0.071944 399.000000 12.6259 &lt; 2.2e-16 ***
@@ -338,6 +425,8 @@ time:trt      0.371660   0.121052 398.000000  3.0703  0.002285 **
 ---
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>newdat0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">trt=</span><span class="dv">0</span><span class="sc">:</span><span class="dv">1</span>, <span class="at">time=</span>Time)</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>mods <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">LDA =</span> fit.LDA, <span class="at">cLDA=</span>fit.cLDA)</span>
@@ -350,6 +439,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>}))</span>
 <span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>pd<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(pd<span class="sc">$</span>trt)</span>
 <span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(pd, <span class="fu">aes</span>(<span class="at">y=</span>Y, <span class="at">x=</span>time, <span class="at">color =</span> Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>() <span class="sc">+</span> <span class="fu">facet_grid</span>(.<span class="sc">~</span>model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -362,6 +452,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <section id="simulate" class="level2">
 <h2 class="anchored" data-anchor-id="simulate">Simulate</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>  dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
@@ -414,14 +506,18 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb16-50"><a href="#cb16-50" aria-hidden="true" tabindex="-1"></a>    }))</span>
 <span id="cb16-51"><a href="#cb16-51" aria-hidden="true" tabindex="-1"></a>  )</span>
 <span id="cb16-52"><a href="#cb16-52" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="simulated-power-results" class="level2">
 <h2 class="anchored" data-anchor-id="simulated-power-results">Simulated power results (%)</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">cbind</span>(<span class="st">'Pr(p&lt;0.05)'</span><span class="ot">=</span><span class="fu">apply</span>(results, <span class="dv">2</span>, <span class="cf">function</span>(x){</span>
 <span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(x <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(x)<span class="sc">*</span><span class="dv">100</span></span>
 <span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>})))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <thead>
@@ -490,6 +586,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <section id="simulation-settings-1" class="level2">
 <h2 class="anchored" data-anchor-id="simulation-settings-1">Simulation settings</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>sigma_residual <span class="ot">&lt;-</span> <span class="dv">1</span></span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>sigma_random_intercept <span class="ot">&lt;-</span> <span class="dv">1</span></span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>sigma_random_slope <span class="ot">&lt;-</span> <span class="dv">1</span></span>
@@ -498,11 +596,14 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>Beta.null <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.5</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="dv">0</span>)</span>
 <span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="co"># per group</span></span>
 <span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">2</span><span class="sc">*</span>n</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="analytic-calculations-1" class="level2">
 <h2 class="anchored" data-anchor-id="analytic-calculations-1">Analytic calculations</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>m <span class="ot">=</span> <span class="fu">length</span>(Time)</span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> <span class="fu">outer</span>(Time, Time, <span class="cf">function</span>(x,y){<span class="fu">cov.t</span>(x,y, sigma_random_intercept<span class="sc">^</span><span class="dv">2</span>, sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, <span class="dv">0</span>)})</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> R <span class="sc">+</span> <span class="fu">diag</span>(sigma_residual<span class="sc">^</span><span class="dv">2</span>, m, m)</span>
@@ -510,6 +611,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="fu">lmmpower</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, </span>
 <span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.e=</span>sigma_residual<span class="sc">^</span><span class="dv">2</span>, <span class="at">sig2.s=</span>sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, </span>
 <span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.i=</span>sigma_random_intercept<span class="sc">^</span><span class="dv">2</span>, <span class="at">cov.s.i=</span><span class="dv">0</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Longitudinal linear model slope power calculation (Diggle et al 2002, page 29) 
@@ -533,7 +635,10 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
 </div>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">diggle.linear.power</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, <span class="at">R=</span>R)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Longitudinal linear model slope power calculation (Diggle et al 2002, page 29) 
@@ -560,6 +665,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <section id="set-up-data-for-simulation-1" class="level2">
 <h2 class="anchored" data-anchor-id="set-up-data-for-simulation-1">Set up data for simulation</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> Time, <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
 <span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
 <span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>time)</span>
@@ -570,6 +677,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0.null <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta.null)]) <span class="sc">%*%</span> Beta.null</span>
 <span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd0, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y0, <span class="at">color=</span>Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -579,6 +687,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
 </div>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
 <span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
 <span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, </span>
@@ -589,6 +699,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb24-9"><a href="#cb24-9" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
 <span id="cb24-10"><a href="#cb24-10" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd1, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y, <span class="at">color=</span>Trt, <span class="at">group =</span> id)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -598,9 +709,12 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
 </div>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># unconstrained:</span></span>
 <span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>fit.LDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>trt<span class="sc">*</span>time, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
 <span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.LDA)<span class="sc">$</span>tTable)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>                Value Std.Error        DF t-value   p-value    
 (Intercept)   0.94916   0.13384 598.00000  7.0919 3.749e-12 ***
@@ -610,9 +724,12 @@ trt:time      0.48156   0.15918 598.00000  3.0251  0.002592 **
 ---
 Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co"># constrained:</span></span>
 <span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>fit.cLDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
 <span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.cLDA)<span class="sc">$</span>tTable)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>                 Value  Std.Error         DF t-value   p-value    
 (Intercept)   1.021636   0.094539 598.000000 10.8065 &lt; 2.2e-16 ***
@@ -623,6 +740,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 </div>
 </div>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>newdat0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">trt=</span><span class="dv">0</span><span class="sc">:</span><span class="dv">1</span>, <span class="at">time=</span>Time)</span>
 <span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>mods <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">LDA =</span> fit.LDA, <span class="at">cLDA=</span>fit.cLDA)</span>
@@ -635,6 +754,7 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>}))</span>
 <span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a>pd<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(pd<span class="sc">$</span>trt)</span>
 <span id="cb29-12"><a href="#cb29-12" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(pd, <span class="fu">aes</span>(<span class="at">y=</span>Y, <span class="at">x=</span>time, <span class="at">color =</span> Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>() <span class="sc">+</span> <span class="fu">facet_grid</span>(.<span class="sc">~</span>model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -647,6 +767,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <section id="simulate-1" class="level2">
 <h2 class="anchored" data-anchor-id="simulate-1">Simulate</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
 <span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
 <span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>  dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
@@ -704,14 +826,18 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb30-55"><a href="#cb30-55" aria-hidden="true" tabindex="-1"></a>    )</span>
 <span id="cb30-56"><a href="#cb30-56" aria-hidden="true" tabindex="-1"></a>  )</span>
 <span id="cb30-57"><a href="#cb30-57" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="simulated-power-results-1" class="level2">
 <h2 class="anchored" data-anchor-id="simulated-power-results-1">Simulated power results (%)</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">cbind</span>(<span class="st">'Pr(p&lt;0.05)'</span><span class="ot">=</span><span class="fu">apply</span>(results, <span class="dv">2</span>, <span class="cf">function</span>(x){</span>
 <span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(x <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(x)<span class="sc">*</span><span class="dv">100</span></span>
 <span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>})))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <thead>
@@ -772,6 +898,8 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <section id="simulation-settings-2" class="level2">
 <h2 class="anchored" data-anchor-id="simulation-settings-2">Simulation settings</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a>Time <span class="ot">&lt;-</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">1</span></span>
 <span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>Beta <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.0514</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="fl">0.0514</span><span class="sc">*</span><span class="fl">0.30</span>)</span>
 <span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>Beta.null <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.0514</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="dv">0</span>)</span>
@@ -779,12 +907,16 @@ Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
 <span id="cb32-5"><a href="#cb32-5" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">64</span> <span class="co"># per group</span></span>
 <span id="cb32-6"><a href="#cb32-6" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">2</span><span class="sc">*</span>n</span>
 <span id="cb32-7"><a href="#cb32-7" aria-hidden="true" tabindex="-1"></a>sd_diff <span class="ot">&lt;-</span> <span class="fl">0.0309</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="analytic-calculations-2" class="level2">
 <h2 class="anchored" data-anchor-id="analytic-calculations-2">Analytic calculations</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">power.t.test</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">sd=</span>sd_diff)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Two-sample t test power calculation 
@@ -803,17 +935,22 @@ NOTE: n is number in *each* group</code></pre>
 <section id="set-up-data-for-simulation-2" class="level2">
 <h2 class="anchored" data-anchor-id="set-up-data-for-simulation-2">Set up data for simulation</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> Time, <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
 <span id="cb35-2"><a href="#cb35-2" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
 <span id="cb35-3"><a href="#cb35-3" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">model.matrix</span>(<span class="sc">~</span> id<span class="sc">+</span>trt<span class="sc">*</span>time, <span class="at">data =</span> dd0))</span>
 <span id="cb35-4"><a href="#cb35-4" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>trt)</span>
 <span id="cb35-5"><a href="#cb35-5" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0 <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta)]) <span class="sc">%*%</span> Beta</span>
 <span id="cb35-6"><a href="#cb35-6" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0.null <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta.null)]) <span class="sc">%*%</span> Beta.null</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="simulate-2" class="level2">
 <h2 class="anchored" data-anchor-id="simulate-2">Simulate</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
 <span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
 <span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a>  ll <span class="ot">&lt;-</span> <span class="fu">lapply</span>(corr, <span class="cf">function</span>(rho){</span>
@@ -873,14 +1010,18 @@ NOTE: n is number in *each* group</code></pre>
 <span id="cb36-57"><a href="#cb36-57" aria-hidden="true" tabindex="-1"></a>  <span class="fu">names</span>(ll) <span class="ot">&lt;-</span> corr</span>
 <span id="cb36-58"><a href="#cb36-58" aria-hidden="true" tabindex="-1"></a>  <span class="fu">unlist</span>(ll)</span>
 <span id="cb36-59"><a href="#cb36-59" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="simulated-power-results-2" class="level2">
 <h2 class="anchored" data-anchor-id="simulated-power-results-2">Simulated power results (%)</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">cbind</span>(<span class="st">'Pr(p&lt;0.05)'</span><span class="ot">=</span><span class="fu">apply</span>(results, <span class="dv">2</span>, <span class="cf">function</span>(x){</span>
 <span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(x <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(x)<span class="sc">*</span><span class="dv">100</span></span>
 <span id="cb37-3"><a href="#cb37-3" aria-hidden="true" tabindex="-1"></a>})))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
 <thead>
@@ -1042,6 +1183,8 @@ NOTE: n is number in *each* group</code></pre>
 <p>This confirms that the cLDA is preferred whenever we have two timepoints in a randomized study; just as ANCOVA is always preferred to t-test. Of course, cLDA has the added advantage of accommodating missing data.</p>
 
 
+<!-- -->
+
 </section>
 </section>
 
@@ -1116,6 +1259,57 @@ NOTE: n is number in *each* group</code></pre>
         container: window.document.getElementById('quarto-embedded-source-code-modal')
       });
       clipboardModal.on('success', onCopySuccess);
+    }
+    const viewSource = window.document.getElementById('quarto-view-source') ||
+                       window.document.getElementById('quarto-code-tools-source');
+    if (viewSource) {
+      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+      viewSource.addEventListener("click", function(e) {
+        if (sourceUrl) {
+          // rstudio viewer pane
+          if (/\bcapabilities=\b/.test(window.location)) {
+            window.open(sourceUrl);
+          } else {
+            window.location.href = sourceUrl;
+          }
+        } else {
+          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+          modal.show();
+        }
+        return false;
+      });
+    }
+    function toggleCodeHandler(show) {
+      return function(e) {
+        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
+        for (let i=0; i<detailsSrc.length; i++) {
+          const details = detailsSrc[i].parentElement;
+          if (show) {
+            details.open = true;
+          } else {
+            details.removeAttribute("open");
+          }
+        }
+        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+        const fromCls = show ? "hidden" : "unhidden";
+        const toCls = show ? "unhidden" : "hidden";
+        for (let i=0; i<cellCodeDivs.length; i++) {
+          const codeDiv = cellCodeDivs[i];
+          if (codeDiv.classList.contains(fromCls)) {
+            codeDiv.classList.remove(fromCls);
+            codeDiv.classList.add(toCls);
+          } 
+        }
+        return false;
+      }
+    }
+    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+    if (hideAllCode) {
+      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    }
+    const showAllCode = window.document.getElementById("quarto-show-all-code");
+    if (showAllCode) {
+      showAllCode.addEventListener("click", toggleCodeHandler(true));
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
@@ -1445,7 +1639,459 @@ NOTE: n is number in *each* group</code></pre>
       }
     }
   });
-  </script>
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb38" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Constrained vs unconstrained longitudinal data analysis"</span></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> "2016-10-21"</span></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a><span class="an">categories:</span></span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a><span class="co">- Longitudinal models</span></span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a><span class="co">- Trial design and power</span></span>
+<span id="cb38-7"><a href="#cb38-7" aria-hidden="true" tabindex="-1"></a><span class="co">- R and software</span></span>
+<span id="cb38-8"><a href="#cb38-8" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> Simulation comparisons of constrained longitudinal analysis, unconstrained models, and baseline-adjusted analyses in randomized trials.</span></span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-11"><a href="#cb38-11" aria-hidden="true" tabindex="-1"></a><span class="fu"># Constrained Longitudinal Data Analysis</span></span>
+<span id="cb38-12"><a href="#cb38-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-13"><a href="#cb38-13" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Liang and Zeger (2000)</span><span class="co">](http://www.jstor.org/stable/25053123)</span> describe a constrained longitudinal data analysis for comparing the time course of two randomized groups in which the model constrains the two groups to share a common mean at baseline. <span class="co">[</span><span class="ot">Lu (2010)</span><span class="co">](https://www.ncbi.nlm.nih.gov/pubmed/19764951)</span> compared the power of this approach to a longitudinal analysis of covariance approach. We conduct a few simple simulation studies to interrogate the effect of the constraint on power to detect group differences. We do not simulate any missing data here.</span>
+<span id="cb38-14"><a href="#cb38-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-15"><a href="#cb38-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Packages used</span></span>
+<span id="cb38-16"><a href="#cb38-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-17"><a href="#cb38-17" aria-hidden="true" tabindex="-1"></a><span class="in">```{r library, results='hide', message=FALSE}</span></span>
+<span id="cb38-18"><a href="#cb38-18" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(longpower)</span>
+<span id="cb38-19"><a href="#cb38-19" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nlme)</span>
+<span id="cb38-20"><a href="#cb38-20" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mvtnorm)</span>
+<span id="cb38-21"><a href="#cb38-21" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(parallel)</span>
+<span id="cb38-22"><a href="#cb38-22" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb38-23"><a href="#cb38-23" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(contrast)</span>
+<span id="cb38-24"><a href="#cb38-24" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb38-25"><a href="#cb38-25" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb38-26"><a href="#cb38-26" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-27"><a href="#cb38-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-28"><a href="#cb38-28" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, results='hide', echo=FALSE}</span></span>
+<span id="cb38-29"><a href="#cb38-29" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span>opts_chunk<span class="sc">$</span><span class="fu">set</span>(<span class="at">fig.width=</span><span class="fl">1.7</span><span class="sc">*</span><span class="dv">7</span>, <span class="at">fig.height=</span><span class="dv">7</span>, <span class="at">crop=</span><span class="cn">TRUE</span>)</span>
+<span id="cb38-30"><a href="#cb38-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-31"><a href="#cb38-31" aria-hidden="true" tabindex="-1"></a><span class="fu">theme_set</span>(<span class="fu">theme_bw</span>(<span class="at">base_size=</span><span class="dv">12</span>))</span>
+<span id="cb38-32"><a href="#cb38-32" aria-hidden="true" tabindex="-1"></a><span class="co"># The palette with black:</span></span>
+<span id="cb38-33"><a href="#cb38-33" aria-hidden="true" tabindex="-1"></a>cbbPalette <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"#0072B2"</span>, <span class="st">"#a21933"</span>, <span class="st">"#CC79A7"</span>, <span class="st">"#000000"</span>, <span class="st">"#E69F00"</span>, <span class="st">"#56B4E9"</span>, <span class="st">"#009E73"</span>, <span class="st">"#F0E442"</span>, <span class="st">"#D55E00"</span>)</span>
+<span id="cb38-34"><a href="#cb38-34" aria-hidden="true" tabindex="-1"></a>dxpal <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"#2b8cbe"</span>, <span class="st">"#fc8d59"</span>,<span class="st">"#e34a33"</span>, <span class="st">"#fdcc8a"</span>, <span class="st">"#74a9cf"</span>)</span>
+<span id="cb38-35"><a href="#cb38-35" aria-hidden="true" tabindex="-1"></a>Palette0 <span class="ot">&lt;-</span> Palette <span class="ot">&lt;-</span> dxpal</span>
+<span id="cb38-36"><a href="#cb38-36" aria-hidden="true" tabindex="-1"></a>scale_colour_discrete <span class="ot">&lt;-</span> <span class="cf">function</span>(...) <span class="fu">scale_colour_manual</span>(..., <span class="at">values=</span>cbbPalette)</span>
+<span id="cb38-37"><a href="#cb38-37" aria-hidden="true" tabindex="-1"></a>scale_fill_discrete <span class="ot">&lt;-</span> <span class="cf">function</span>(...) <span class="fu">scale_fill_manual</span>(..., <span class="at">values=</span>cbbPalette)</span>
+<span id="cb38-38"><a href="#cb38-38" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-39"><a href="#cb38-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-40"><a href="#cb38-40" aria-hidden="true" tabindex="-1"></a><span class="fu"># Pre-post design with two repeated measures simulated via random intercept model</span></span>
+<span id="cb38-41"><a href="#cb38-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-42"><a href="#cb38-42" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulation settings</span></span>
+<span id="cb38-43"><a href="#cb38-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-44"><a href="#cb38-44" aria-hidden="true" tabindex="-1"></a><span class="in">```{r sim_settings}</span></span>
+<span id="cb38-45"><a href="#cb38-45" aria-hidden="true" tabindex="-1"></a>sigma_residual <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb38-46"><a href="#cb38-46" aria-hidden="true" tabindex="-1"></a>sigma_random_intercept <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb38-47"><a href="#cb38-47" aria-hidden="true" tabindex="-1"></a>sigma_random_slope <span class="ot">&lt;-</span> <span class="dv">0</span></span>
+<span id="cb38-48"><a href="#cb38-48" aria-hidden="true" tabindex="-1"></a>Time <span class="ot">&lt;-</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">1</span></span>
+<span id="cb38-49"><a href="#cb38-49" aria-hidden="true" tabindex="-1"></a>Beta <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.5</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="fl">0.4</span>)</span>
+<span id="cb38-50"><a href="#cb38-50" aria-hidden="true" tabindex="-1"></a>Beta.null <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.5</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="dv">0</span>)</span>
+<span id="cb38-51"><a href="#cb38-51" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">200</span> <span class="co"># per group</span></span>
+<span id="cb38-52"><a href="#cb38-52" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">2</span><span class="sc">*</span>n</span>
+<span id="cb38-53"><a href="#cb38-53" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-54"><a href="#cb38-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-55"><a href="#cb38-55" aria-hidden="true" tabindex="-1"></a><span class="fu">## Analytic calculations</span></span>
+<span id="cb38-56"><a href="#cb38-56" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-57"><a href="#cb38-57" aria-hidden="true" tabindex="-1"></a><span class="in">```{r calcs}</span></span>
+<span id="cb38-58"><a href="#cb38-58" aria-hidden="true" tabindex="-1"></a>cov.t <span class="ot">&lt;-</span> <span class="cf">function</span>(t1, t2, sig2.i, sig2.s, cov.s.i){</span>
+<span id="cb38-59"><a href="#cb38-59" aria-hidden="true" tabindex="-1"></a>        sig2.i <span class="sc">+</span> t1<span class="sc">*</span>t2<span class="sc">*</span>sig2.s <span class="sc">+</span> (t1<span class="sc">+</span>t2)<span class="sc">*</span>cov.s.i</span>
+<span id="cb38-60"><a href="#cb38-60" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb38-61"><a href="#cb38-61" aria-hidden="true" tabindex="-1"></a>m <span class="ot">=</span> <span class="fu">length</span>(Time)</span>
+<span id="cb38-62"><a href="#cb38-62" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> <span class="fu">outer</span>(Time, Time, <span class="cf">function</span>(x,y){<span class="fu">cov.t</span>(x,y, sigma_random_intercept<span class="sc">^</span><span class="dv">2</span>, sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, <span class="dv">0</span>)})</span>
+<span id="cb38-63"><a href="#cb38-63" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> R <span class="sc">+</span> <span class="fu">diag</span>(sigma_residual<span class="sc">^</span><span class="dv">2</span>, m, m)</span>
+<span id="cb38-64"><a href="#cb38-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-65"><a href="#cb38-65" aria-hidden="true" tabindex="-1"></a><span class="fu">power.t.test</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">sd=</span><span class="fu">sqrt</span>(<span class="dv">2</span><span class="sc">*</span>sigma_random_intercept))</span>
+<span id="cb38-66"><a href="#cb38-66" aria-hidden="true" tabindex="-1"></a><span class="fu">lmmpower</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, </span>
+<span id="cb38-67"><a href="#cb38-67" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.e=</span>sigma_residual<span class="sc">^</span><span class="dv">2</span>, <span class="at">sig2.s=</span>sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, </span>
+<span id="cb38-68"><a href="#cb38-68" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.i=</span>sigma_random_intercept, <span class="at">cov.s.i=</span><span class="dv">0</span>)</span>
+<span id="cb38-69"><a href="#cb38-69" aria-hidden="true" tabindex="-1"></a><span class="fu">diggle.linear.power</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, <span class="at">R=</span>R)</span>
+<span id="cb38-70"><a href="#cb38-70" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-71"><a href="#cb38-71" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-72"><a href="#cb38-72" aria-hidden="true" tabindex="-1"></a><span class="fu">## Set up data for simulation</span></span>
+<span id="cb38-73"><a href="#cb38-73" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-74"><a href="#cb38-74" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, sim_data_setup}</span></span>
+<span id="cb38-75"><a href="#cb38-75" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> Time, <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
+<span id="cb38-76"><a href="#cb38-76" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb38-77"><a href="#cb38-77" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">model.matrix</span>(<span class="sc">~</span> id<span class="sc">+</span>trt<span class="sc">*</span>time, <span class="at">data =</span> dd0))</span>
+<span id="cb38-78"><a href="#cb38-78" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>trt)</span>
+<span id="cb38-79"><a href="#cb38-79" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0 <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta)]) <span class="sc">%*%</span> Beta</span>
+<span id="cb38-80"><a href="#cb38-80" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0.null <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta.null)]) <span class="sc">%*%</span> Beta.null</span>
+<span id="cb38-81"><a href="#cb38-81" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd0, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y0, <span class="at">color=</span>Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb38-82"><a href="#cb38-82" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-83"><a href="#cb38-83" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
+<span id="cb38-84"><a href="#cb38-84" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
+<span id="cb38-85"><a href="#cb38-85" aria-hidden="true" tabindex="-1"></a>  <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, </span>
+<span id="cb38-86"><a href="#cb38-86" aria-hidden="true" tabindex="-1"></a>  <span class="at">ran.intercept =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_intercept),</span>
+<span id="cb38-87"><a href="#cb38-87" aria-hidden="true" tabindex="-1"></a>  <span class="at">ran.slope     =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_slope)</span>
+<span id="cb38-88"><a href="#cb38-88" aria-hidden="true" tabindex="-1"></a>))</span>
+<span id="cb38-89"><a href="#cb38-89" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fu">nrow</span>(dd1), <span class="at">sd=</span>sigma_residual)</span>
+<span id="cb38-90"><a href="#cb38-90" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-91"><a href="#cb38-91" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
+<span id="cb38-92"><a href="#cb38-92" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd1, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y, <span class="at">color=</span>Trt, <span class="at">group =</span> id)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb38-93"><a href="#cb38-93" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-94"><a href="#cb38-94" aria-hidden="true" tabindex="-1"></a><span class="co"># unconstrained:</span></span>
+<span id="cb38-95"><a href="#cb38-95" aria-hidden="true" tabindex="-1"></a>fit.LDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>trt<span class="sc">*</span>time, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
+<span id="cb38-96"><a href="#cb38-96" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.LDA)<span class="sc">$</span>tTable)</span>
+<span id="cb38-97"><a href="#cb38-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-98"><a href="#cb38-98" aria-hidden="true" tabindex="-1"></a><span class="co"># constrained:</span></span>
+<span id="cb38-99"><a href="#cb38-99" aria-hidden="true" tabindex="-1"></a>fit.cLDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
+<span id="cb38-100"><a href="#cb38-100" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.cLDA)<span class="sc">$</span>tTable)</span>
+<span id="cb38-101"><a href="#cb38-101" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-102"><a href="#cb38-102" aria-hidden="true" tabindex="-1"></a>newdat0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">trt=</span><span class="dv">0</span><span class="sc">:</span><span class="dv">1</span>, <span class="at">time=</span>Time)</span>
+<span id="cb38-103"><a href="#cb38-103" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-104"><a href="#cb38-104" aria-hidden="true" tabindex="-1"></a>mods <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">LDA =</span> fit.LDA, <span class="at">cLDA=</span>fit.cLDA)</span>
+<span id="cb38-105"><a href="#cb38-105" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-106"><a href="#cb38-106" aria-hidden="true" tabindex="-1"></a>pd <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="fu">names</span>(mods), <span class="cf">function</span>(name){</span>
+<span id="cb38-107"><a href="#cb38-107" aria-hidden="true" tabindex="-1"></a>  <span class="fu">cbind</span>(newdat0, </span>
+<span id="cb38-108"><a href="#cb38-108" aria-hidden="true" tabindex="-1"></a>    <span class="at">Y=</span><span class="fu">predict</span>(mods[[name]], newdat0, <span class="at">level=</span><span class="dv">0</span>),</span>
+<span id="cb38-109"><a href="#cb38-109" aria-hidden="true" tabindex="-1"></a>    <span class="at">model =</span> name</span>
+<span id="cb38-110"><a href="#cb38-110" aria-hidden="true" tabindex="-1"></a>  ) </span>
+<span id="cb38-111"><a href="#cb38-111" aria-hidden="true" tabindex="-1"></a>}))</span>
+<span id="cb38-112"><a href="#cb38-112" aria-hidden="true" tabindex="-1"></a>pd<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(pd<span class="sc">$</span>trt)</span>
+<span id="cb38-113"><a href="#cb38-113" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(pd, <span class="fu">aes</span>(<span class="at">y=</span>Y, <span class="at">x=</span>time, <span class="at">color =</span> Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>() <span class="sc">+</span> <span class="fu">facet_grid</span>(.<span class="sc">~</span>model)</span>
+<span id="cb38-114"><a href="#cb38-114" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-115"><a href="#cb38-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-116"><a href="#cb38-116" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulate</span></span>
+<span id="cb38-117"><a href="#cb38-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-118"><a href="#cb38-118" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, simulations, eval=FALSE}</span></span>
+<span id="cb38-119"><a href="#cb38-119" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
+<span id="cb38-120"><a href="#cb38-120" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
+<span id="cb38-121"><a href="#cb38-121" aria-hidden="true" tabindex="-1"></a>  dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
+<span id="cb38-122"><a href="#cb38-122" aria-hidden="true" tabindex="-1"></a>    <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N,</span>
+<span id="cb38-123"><a href="#cb38-123" aria-hidden="true" tabindex="-1"></a>    <span class="at">ran.intercept =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_intercept),</span>
+<span id="cb38-124"><a href="#cb38-124" aria-hidden="true" tabindex="-1"></a>    <span class="at">ran.slope     =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_slope)</span>
+<span id="cb38-125"><a href="#cb38-125" aria-hidden="true" tabindex="-1"></a>  ))</span>
+<span id="cb38-126"><a href="#cb38-126" aria-hidden="true" tabindex="-1"></a>  dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fu">nrow</span>(dd1), <span class="at">sd=</span>sigma_residual)</span>
+<span id="cb38-127"><a href="#cb38-127" aria-hidden="true" tabindex="-1"></a>  dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
+<span id="cb38-128"><a href="#cb38-128" aria-hidden="true" tabindex="-1"></a>  dd1<span class="sc">$</span>Y.null <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0.null <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
+<span id="cb38-129"><a href="#cb38-129" aria-hidden="true" tabindex="-1"></a>  ddw <span class="ot">&lt;-</span> <span class="fu">merge</span>(</span>
+<span id="cb38-130"><a href="#cb38-130" aria-hidden="true" tabindex="-1"></a>    <span class="fu">subset</span>(dd1, time<span class="sc">==</span><span class="dv">0</span>, <span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'trt'</span>, <span class="st">'Y'</span>, <span class="st">'Y.null'</span>)),</span>
+<span id="cb38-131"><a href="#cb38-131" aria-hidden="true" tabindex="-1"></a>    <span class="fu">subset</span>(dd1, time<span class="sc">==</span><span class="dv">1</span>, <span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'trt'</span>, <span class="st">'Y'</span>, <span class="st">'Y.null'</span>)),</span>
+<span id="cb38-132"><a href="#cb38-132" aria-hidden="true" tabindex="-1"></a>    <span class="at">by=</span><span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'trt'</span>), <span class="at">suffixes=</span><span class="fu">c</span>(<span class="st">'.0'</span>,<span class="st">'.1'</span>)</span>
+<span id="cb38-133"><a href="#cb38-133" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-134"><a href="#cb38-134" aria-hidden="true" tabindex="-1"></a>  ddw<span class="sc">$</span>d <span class="ot">&lt;-</span> <span class="fu">with</span>(ddw, Y<span class="fl">.1</span><span class="sc">-</span>Y<span class="fl">.0</span>)</span>
+<span id="cb38-135"><a href="#cb38-135" aria-hidden="true" tabindex="-1"></a>  ddw<span class="sc">$</span>d.null <span class="ot">&lt;-</span> <span class="fu">with</span>(ddw, Y.null<span class="fl">.1</span><span class="sc">-</span>Y.null<span class="fl">.0</span>)</span>
+<span id="cb38-136"><a href="#cb38-136" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-137"><a href="#cb38-137" aria-hidden="true" tabindex="-1"></a>  prepost <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb38-138"><a href="#cb38-138" aria-hidden="true" tabindex="-1"></a>    <span class="at">ttest.power   =</span> <span class="fu">t.test</span>(         d<span class="sc">~</span>trt, <span class="at">data=</span>ddw)<span class="sc">$</span>p.value,</span>
+<span id="cb38-139"><a href="#cb38-139" aria-hidden="true" tabindex="-1"></a>    <span class="at">ttest.alpha   =</span> <span class="fu">t.test</span>(    d.null<span class="sc">~</span>trt, <span class="at">data=</span>ddw)<span class="sc">$</span>p.value,</span>
+<span id="cb38-140"><a href="#cb38-140" aria-hidden="true" tabindex="-1"></a>    <span class="at">ancova1.power =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(     d<span class="sc">~</span>Y<span class="fl">.0</span> <span class="sc">+</span> trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>],</span>
+<span id="cb38-141"><a href="#cb38-141" aria-hidden="true" tabindex="-1"></a>    <span class="at">ancova1.alpha =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(d.null<span class="sc">~</span>Y.null<span class="fl">.0</span> <span class="sc">+</span> trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>],</span>
+<span id="cb38-142"><a href="#cb38-142" aria-hidden="true" tabindex="-1"></a>    <span class="at">ancova2.power =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(     d<span class="sc">~</span><span class="fu">scale</span>(Y<span class="fl">.0</span>)<span class="sc">*</span>trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>],</span>
+<span id="cb38-143"><a href="#cb38-143" aria-hidden="true" tabindex="-1"></a>    <span class="at">ancova2.alpha =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(d.null<span class="sc">~</span><span class="fu">scale</span>(Y.null<span class="fl">.0</span>)<span class="sc">*</span>trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>]</span>
+<span id="cb38-144"><a href="#cb38-144" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-145"><a href="#cb38-145" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-146"><a href="#cb38-146" aria-hidden="true" tabindex="-1"></a>  fits <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb38-147"><a href="#cb38-147" aria-hidden="true" tabindex="-1"></a>    <span class="at">LDA.power  =</span> <span class="fu">lme</span>(     Y<span class="sc">~</span>time<span class="sc">*</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1),</span>
+<span id="cb38-148"><a href="#cb38-148" aria-hidden="true" tabindex="-1"></a>    <span class="at">LDA.alpha  =</span> <span class="fu">lme</span>(Y.null<span class="sc">~</span>time<span class="sc">*</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1),</span>
+<span id="cb38-149"><a href="#cb38-149" aria-hidden="true" tabindex="-1"></a>    <span class="at">cLDA.power =</span> <span class="fu">lme</span>(     Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1),</span>
+<span id="cb38-150"><a href="#cb38-150" aria-hidden="true" tabindex="-1"></a>    <span class="at">cLDA.alpha =</span> <span class="fu">lme</span>(Y.null<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
+<span id="cb38-151"><a href="#cb38-151" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-152"><a href="#cb38-152" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-153"><a href="#cb38-153" aria-hidden="true" tabindex="-1"></a>  <span class="fu">c</span>(<span class="fu">unlist</span>(prepost),</span>
+<span id="cb38-154"><a href="#cb38-154" aria-hidden="true" tabindex="-1"></a>    <span class="at">slopes =</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits, <span class="cf">function</span>(fit){</span>
+<span id="cb38-155"><a href="#cb38-155" aria-hidden="true" tabindex="-1"></a>      <span class="fu">summary</span>(fit)<span class="sc">$</span>tTable[<span class="st">'time:trt'</span>, <span class="st">'p-value'</span>]</span>
+<span id="cb38-156"><a href="#cb38-156" aria-hidden="true" tabindex="-1"></a>    })),</span>
+<span id="cb38-157"><a href="#cb38-157" aria-hidden="true" tabindex="-1"></a>    <span class="at">contrasts =</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits[<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>], <span class="cf">function</span>(fit){</span>
+<span id="cb38-158"><a href="#cb38-158" aria-hidden="true" tabindex="-1"></a>      pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-159"><a href="#cb38-159" aria-hidden="true" tabindex="-1"></a>        <span class="at">a=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-160"><a href="#cb38-160" aria-hidden="true" tabindex="-1"></a>        <span class="at">b=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-161"><a href="#cb38-161" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span>(<span class="fu">class</span>(pv) <span class="sc">==</span> <span class="st">'try-error'</span>){</span>
+<span id="cb38-162"><a href="#cb38-162" aria-hidden="true" tabindex="-1"></a>        fit <span class="ot">&lt;-</span> <span class="fu">update</span>(fit, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id)</span>
+<span id="cb38-163"><a href="#cb38-163" aria-hidden="true" tabindex="-1"></a>        pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-164"><a href="#cb38-164" aria-hidden="true" tabindex="-1"></a>          <span class="at">a=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-165"><a href="#cb38-165" aria-hidden="true" tabindex="-1"></a>          <span class="at">b=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-166"><a href="#cb38-166" aria-hidden="true" tabindex="-1"></a>      }</span>
+<span id="cb38-167"><a href="#cb38-167" aria-hidden="true" tabindex="-1"></a>      pv</span>
+<span id="cb38-168"><a href="#cb38-168" aria-hidden="true" tabindex="-1"></a>    }))</span>
+<span id="cb38-169"><a href="#cb38-169" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-170"><a href="#cb38-170" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>))</span>
+<span id="cb38-171"><a href="#cb38-171" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-172"><a href="#cb38-172" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-173"><a href="#cb38-173" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, load_results, echo=FALSE}</span></span>
+<span id="cb38-174"><a href="#cb38-174" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">'2016-10-21-constrained-longitudinal-data-analysis-a.Rdata'</span>)</span>
+<span id="cb38-175"><a href="#cb38-175" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-176"><a href="#cb38-176" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-177"><a href="#cb38-177" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulated power results (%)</span></span>
+<span id="cb38-178"><a href="#cb38-178" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-179"><a href="#cb38-179" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, sim_results}</span></span>
+<span id="cb38-180"><a href="#cb38-180" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">cbind</span>(<span class="st">'Pr(p&lt;0.05)'</span><span class="ot">=</span><span class="fu">apply</span>(results, <span class="dv">2</span>, <span class="cf">function</span>(x){</span>
+<span id="cb38-181"><a href="#cb38-181" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(x <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(x)<span class="sc">*</span><span class="dv">100</span></span>
+<span id="cb38-182"><a href="#cb38-182" aria-hidden="true" tabindex="-1"></a>})))</span>
+<span id="cb38-183"><a href="#cb38-183" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-184"><a href="#cb38-184" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-185"><a href="#cb38-185" aria-hidden="true" tabindex="-1"></a><span class="fu"># Four repeated measures simulated via random slope model</span></span>
+<span id="cb38-186"><a href="#cb38-186" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulation settings</span></span>
+<span id="cb38-189"><a href="#cb38-189" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-190"><a href="#cb38-190" aria-hidden="true" tabindex="-1"></a>sigma_residual <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb38-191"><a href="#cb38-191" aria-hidden="true" tabindex="-1"></a>sigma_random_intercept <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb38-192"><a href="#cb38-192" aria-hidden="true" tabindex="-1"></a>sigma_random_slope <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb38-193"><a href="#cb38-193" aria-hidden="true" tabindex="-1"></a>Time <span class="ot">&lt;-</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">3</span></span>
+<span id="cb38-194"><a href="#cb38-194" aria-hidden="true" tabindex="-1"></a>Beta <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.5</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="fl">0.434</span>)</span>
+<span id="cb38-195"><a href="#cb38-195" aria-hidden="true" tabindex="-1"></a>Beta.null <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.5</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="dv">0</span>)</span>
+<span id="cb38-196"><a href="#cb38-196" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="co"># per group</span></span>
+<span id="cb38-197"><a href="#cb38-197" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">2</span><span class="sc">*</span>n</span>
+<span id="cb38-198"><a href="#cb38-198" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-199"><a href="#cb38-199" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-200"><a href="#cb38-200" aria-hidden="true" tabindex="-1"></a><span class="fu">## Analytic calculations</span></span>
+<span id="cb38-201"><a href="#cb38-201" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-204"><a href="#cb38-204" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-205"><a href="#cb38-205" aria-hidden="true" tabindex="-1"></a>m <span class="ot">=</span> <span class="fu">length</span>(Time)</span>
+<span id="cb38-206"><a href="#cb38-206" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> <span class="fu">outer</span>(Time, Time, <span class="cf">function</span>(x,y){<span class="fu">cov.t</span>(x,y, sigma_random_intercept<span class="sc">^</span><span class="dv">2</span>, sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, <span class="dv">0</span>)})</span>
+<span id="cb38-207"><a href="#cb38-207" aria-hidden="true" tabindex="-1"></a>R <span class="ot">=</span> R <span class="sc">+</span> <span class="fu">diag</span>(sigma_residual<span class="sc">^</span><span class="dv">2</span>, m, m)</span>
+<span id="cb38-208"><a href="#cb38-208" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-209"><a href="#cb38-209" aria-hidden="true" tabindex="-1"></a><span class="fu">lmmpower</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, </span>
+<span id="cb38-210"><a href="#cb38-210" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.e=</span>sigma_residual<span class="sc">^</span><span class="dv">2</span>, <span class="at">sig2.s=</span>sigma_random_slope<span class="sc">^</span><span class="dv">2</span>, </span>
+<span id="cb38-211"><a href="#cb38-211" aria-hidden="true" tabindex="-1"></a>  <span class="at">sig2.i=</span>sigma_random_intercept<span class="sc">^</span><span class="dv">2</span>, <span class="at">cov.s.i=</span><span class="dv">0</span>)</span>
+<span id="cb38-212"><a href="#cb38-212" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-213"><a href="#cb38-213" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-216"><a href="#cb38-216" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-217"><a href="#cb38-217" aria-hidden="true" tabindex="-1"></a><span class="fu">diggle.linear.power</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">t=</span>Time, <span class="at">R=</span>R)</span>
+<span id="cb38-218"><a href="#cb38-218" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-219"><a href="#cb38-219" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-220"><a href="#cb38-220" aria-hidden="true" tabindex="-1"></a><span class="fu">## Set up data for simulation</span></span>
+<span id="cb38-221"><a href="#cb38-221" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-224"><a href="#cb38-224" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-225"><a href="#cb38-225" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> Time, <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
+<span id="cb38-226"><a href="#cb38-226" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb38-227"><a href="#cb38-227" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>time)</span>
+<span id="cb38-228"><a href="#cb38-228" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">model.matrix</span>(<span class="sc">~</span> id<span class="sc">+</span>trt<span class="sc">*</span>time<span class="sc">+</span>t, <span class="at">data =</span> dd0))</span>
+<span id="cb38-229"><a href="#cb38-229" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>t <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>time)</span>
+<span id="cb38-230"><a href="#cb38-230" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>trt)</span>
+<span id="cb38-231"><a href="#cb38-231" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0 <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta)]) <span class="sc">%*%</span> Beta</span>
+<span id="cb38-232"><a href="#cb38-232" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0.null <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta.null)]) <span class="sc">%*%</span> Beta.null</span>
+<span id="cb38-233"><a href="#cb38-233" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-234"><a href="#cb38-234" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd0, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y0, <span class="at">color=</span>Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb38-235"><a href="#cb38-235" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-236"><a href="#cb38-236" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-239"><a href="#cb38-239" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-240"><a href="#cb38-240" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
+<span id="cb38-241"><a href="#cb38-241" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
+<span id="cb38-242"><a href="#cb38-242" aria-hidden="true" tabindex="-1"></a>  <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, </span>
+<span id="cb38-243"><a href="#cb38-243" aria-hidden="true" tabindex="-1"></a>  <span class="at">ran.intercept =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_intercept),</span>
+<span id="cb38-244"><a href="#cb38-244" aria-hidden="true" tabindex="-1"></a>  <span class="at">ran.slope     =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_slope)</span>
+<span id="cb38-245"><a href="#cb38-245" aria-hidden="true" tabindex="-1"></a>))</span>
+<span id="cb38-246"><a href="#cb38-246" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fu">nrow</span>(dd1), <span class="at">sd=</span>sigma_residual)</span>
+<span id="cb38-247"><a href="#cb38-247" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-248"><a href="#cb38-248" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
+<span id="cb38-249"><a href="#cb38-249" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd1, <span class="fu">aes</span>(<span class="at">x=</span>time, <span class="at">y=</span>Y, <span class="at">color=</span>Trt, <span class="at">group =</span> id)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb38-250"><a href="#cb38-250" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-251"><a href="#cb38-251" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-254"><a href="#cb38-254" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-255"><a href="#cb38-255" aria-hidden="true" tabindex="-1"></a><span class="co"># unconstrained:</span></span>
+<span id="cb38-256"><a href="#cb38-256" aria-hidden="true" tabindex="-1"></a>fit.LDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>trt<span class="sc">*</span>time, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
+<span id="cb38-257"><a href="#cb38-257" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.LDA)<span class="sc">$</span>tTable)</span>
+<span id="cb38-258"><a href="#cb38-258" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-259"><a href="#cb38-259" aria-hidden="true" tabindex="-1"></a><span class="co"># constrained:</span></span>
+<span id="cb38-260"><a href="#cb38-260" aria-hidden="true" tabindex="-1"></a>fit.cLDA <span class="ot">&lt;-</span> <span class="fu">lme</span>(Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1)</span>
+<span id="cb38-261"><a href="#cb38-261" aria-hidden="true" tabindex="-1"></a><span class="fu">printCoefmat</span>(<span class="fu">summary</span>(fit.cLDA)<span class="sc">$</span>tTable)</span>
+<span id="cb38-262"><a href="#cb38-262" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-263"><a href="#cb38-263" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-266"><a href="#cb38-266" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-267"><a href="#cb38-267" aria-hidden="true" tabindex="-1"></a>newdat0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">trt=</span><span class="dv">0</span><span class="sc">:</span><span class="dv">1</span>, <span class="at">time=</span>Time)</span>
+<span id="cb38-268"><a href="#cb38-268" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-269"><a href="#cb38-269" aria-hidden="true" tabindex="-1"></a>mods <span class="ot">&lt;-</span> <span class="fu">list</span>(<span class="at">LDA =</span> fit.LDA, <span class="at">cLDA=</span>fit.cLDA)</span>
+<span id="cb38-270"><a href="#cb38-270" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-271"><a href="#cb38-271" aria-hidden="true" tabindex="-1"></a>pd <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">lapply</span>(<span class="fu">names</span>(mods), <span class="cf">function</span>(name){</span>
+<span id="cb38-272"><a href="#cb38-272" aria-hidden="true" tabindex="-1"></a>  <span class="fu">cbind</span>(newdat0, </span>
+<span id="cb38-273"><a href="#cb38-273" aria-hidden="true" tabindex="-1"></a>    <span class="at">Y=</span><span class="fu">predict</span>(mods[[name]], newdat0, <span class="at">level=</span><span class="dv">0</span>),</span>
+<span id="cb38-274"><a href="#cb38-274" aria-hidden="true" tabindex="-1"></a>    <span class="at">model =</span> name</span>
+<span id="cb38-275"><a href="#cb38-275" aria-hidden="true" tabindex="-1"></a>  ) </span>
+<span id="cb38-276"><a href="#cb38-276" aria-hidden="true" tabindex="-1"></a>}))</span>
+<span id="cb38-277"><a href="#cb38-277" aria-hidden="true" tabindex="-1"></a>pd<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(pd<span class="sc">$</span>trt)</span>
+<span id="cb38-278"><a href="#cb38-278" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(pd, <span class="fu">aes</span>(<span class="at">y=</span>Y, <span class="at">x=</span>time, <span class="at">color =</span> Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>() <span class="sc">+</span> <span class="fu">facet_grid</span>(.<span class="sc">~</span>model)</span>
+<span id="cb38-279"><a href="#cb38-279" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-280"><a href="#cb38-280" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-281"><a href="#cb38-281" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulate</span></span>
+<span id="cb38-282"><a href="#cb38-282" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-283"><a href="#cb38-283" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, eval=FALSE}</span></span>
+<span id="cb38-284"><a href="#cb38-284" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
+<span id="cb38-285"><a href="#cb38-285" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
+<span id="cb38-286"><a href="#cb38-286" aria-hidden="true" tabindex="-1"></a>  dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(</span>
+<span id="cb38-287"><a href="#cb38-287" aria-hidden="true" tabindex="-1"></a>    <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N,</span>
+<span id="cb38-288"><a href="#cb38-288" aria-hidden="true" tabindex="-1"></a>    <span class="at">ran.intercept =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_intercept),</span>
+<span id="cb38-289"><a href="#cb38-289" aria-hidden="true" tabindex="-1"></a>    <span class="at">ran.slope     =</span> <span class="fu">rnorm</span>(N, <span class="at">sd=</span>sigma_random_slope)</span>
+<span id="cb38-290"><a href="#cb38-290" aria-hidden="true" tabindex="-1"></a>  ))</span>
+<span id="cb38-291"><a href="#cb38-291" aria-hidden="true" tabindex="-1"></a>  dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">rnorm</span>(<span class="fu">nrow</span>(dd1), <span class="at">sd=</span>sigma_residual)</span>
+<span id="cb38-292"><a href="#cb38-292" aria-hidden="true" tabindex="-1"></a>  dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
+<span id="cb38-293"><a href="#cb38-293" aria-hidden="true" tabindex="-1"></a>  dd1<span class="sc">$</span>Y.null <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0.null <span class="sc">+</span> ran.intercept <span class="sc">+</span> ran.slope<span class="sc">*</span>time <span class="sc">+</span> e)</span>
+<span id="cb38-294"><a href="#cb38-294" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-295"><a href="#cb38-295" aria-hidden="true" tabindex="-1"></a>  fits.cts <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb38-296"><a href="#cb38-296" aria-hidden="true" tabindex="-1"></a>    <span class="at">LDA.power  =</span> <span class="fu">lme</span>(     Y<span class="sc">~</span>time<span class="sc">*</span>trt, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>)),</span>
+<span id="cb38-297"><a href="#cb38-297" aria-hidden="true" tabindex="-1"></a>    <span class="at">LDA.alpha  =</span> <span class="fu">lme</span>(Y.null<span class="sc">~</span>time<span class="sc">*</span>trt, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>)),</span>
+<span id="cb38-298"><a href="#cb38-298" aria-hidden="true" tabindex="-1"></a>    <span class="at">cLDA.power =</span> <span class="fu">lme</span>(     Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>)),</span>
+<span id="cb38-299"><a href="#cb38-299" aria-hidden="true" tabindex="-1"></a>    <span class="at">cLDA.alpha =</span> <span class="fu">lme</span>(Y.null<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span>time<span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>))</span>
+<span id="cb38-300"><a href="#cb38-300" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-301"><a href="#cb38-301" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-302"><a href="#cb38-302" aria-hidden="true" tabindex="-1"></a>  fits.cat <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb38-303"><a href="#cb38-303" aria-hidden="true" tabindex="-1"></a>    <span class="at">LDA.power  =</span> <span class="fu">gls</span>(     Y<span class="sc">~</span>(t1<span class="sc">+</span>t2<span class="sc">+</span>t3)<span class="sc">*</span>trt, <span class="at">data=</span>dd1,</span>
+<span id="cb38-304"><a href="#cb38-304" aria-hidden="true" tabindex="-1"></a>      <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> time <span class="sc">|</span> id), <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> time)),</span>
+<span id="cb38-305"><a href="#cb38-305" aria-hidden="true" tabindex="-1"></a>    <span class="at">LDA.alpha  =</span> <span class="fu">gls</span>(Y.null<span class="sc">~</span>(t1<span class="sc">+</span>t2<span class="sc">+</span>t3)<span class="sc">*</span>trt, <span class="at">data=</span>dd1,</span>
+<span id="cb38-306"><a href="#cb38-306" aria-hidden="true" tabindex="-1"></a>      <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> time <span class="sc">|</span> id), <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> time)),</span>
+<span id="cb38-307"><a href="#cb38-307" aria-hidden="true" tabindex="-1"></a>    <span class="at">cLDA.power =</span> <span class="fu">gls</span>(     Y<span class="sc">~</span>t1<span class="sc">+</span>t2<span class="sc">+</span>t3<span class="sc">+</span>(t1<span class="sc">+</span>t2<span class="sc">+</span>t3)<span class="sc">:</span>trt, <span class="at">data=</span>dd1,</span>
+<span id="cb38-308"><a href="#cb38-308" aria-hidden="true" tabindex="-1"></a>      <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> time <span class="sc">|</span> id), <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> time)),</span>
+<span id="cb38-309"><a href="#cb38-309" aria-hidden="true" tabindex="-1"></a>    <span class="at">cLDA.alpha =</span> <span class="fu">gls</span>(Y.null<span class="sc">~</span>t1<span class="sc">+</span>t2<span class="sc">+</span>t3<span class="sc">+</span>(t1<span class="sc">+</span>t2<span class="sc">+</span>t3)<span class="sc">:</span>trt, <span class="at">data=</span>dd1,</span>
+<span id="cb38-310"><a href="#cb38-310" aria-hidden="true" tabindex="-1"></a>      <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> time <span class="sc">|</span> id), <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> time))</span>
+<span id="cb38-311"><a href="#cb38-311" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-312"><a href="#cb38-312" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-313"><a href="#cb38-313" aria-hidden="true" tabindex="-1"></a>  <span class="fu">c</span>(<span class="at">slopes =</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits.cts, <span class="cf">function</span>(fit){</span>
+<span id="cb38-314"><a href="#cb38-314" aria-hidden="true" tabindex="-1"></a>      <span class="fu">summary</span>(fit)<span class="sc">$</span>tTable[<span class="st">'time:trt'</span>, <span class="st">'p-value'</span>]</span>
+<span id="cb38-315"><a href="#cb38-315" aria-hidden="true" tabindex="-1"></a>    })),</span>
+<span id="cb38-316"><a href="#cb38-316" aria-hidden="true" tabindex="-1"></a>    <span class="at">contrasts.cts =</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits.cts[<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>], <span class="cf">function</span>(fit){</span>
+<span id="cb38-317"><a href="#cb38-317" aria-hidden="true" tabindex="-1"></a>      pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-318"><a href="#cb38-318" aria-hidden="true" tabindex="-1"></a>        <span class="at">a=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-319"><a href="#cb38-319" aria-hidden="true" tabindex="-1"></a>        <span class="at">b=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-320"><a href="#cb38-320" aria-hidden="true" tabindex="-1"></a>      <span class="cf">if</span>(<span class="fu">class</span>(pv) <span class="sc">==</span> <span class="st">'try-error'</span>){</span>
+<span id="cb38-321"><a href="#cb38-321" aria-hidden="true" tabindex="-1"></a>        fit <span class="ot">&lt;-</span> <span class="fu">update</span>(fit, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id)</span>
+<span id="cb38-322"><a href="#cb38-322" aria-hidden="true" tabindex="-1"></a>        pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-323"><a href="#cb38-323" aria-hidden="true" tabindex="-1"></a>          <span class="at">a=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-324"><a href="#cb38-324" aria-hidden="true" tabindex="-1"></a>          <span class="at">b=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-325"><a href="#cb38-325" aria-hidden="true" tabindex="-1"></a>      }</span>
+<span id="cb38-326"><a href="#cb38-326" aria-hidden="true" tabindex="-1"></a>      pv</span>
+<span id="cb38-327"><a href="#cb38-327" aria-hidden="true" tabindex="-1"></a>    })),</span>
+<span id="cb38-328"><a href="#cb38-328" aria-hidden="true" tabindex="-1"></a>    <span class="at">contrasts.cat =</span> <span class="fu">c</span>(</span>
+<span id="cb38-329"><a href="#cb38-329" aria-hidden="true" tabindex="-1"></a>      <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits.cat[<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>], <span class="cf">function</span>(fit){</span>
+<span id="cb38-330"><a href="#cb38-330" aria-hidden="true" tabindex="-1"></a>        pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-331"><a href="#cb38-331" aria-hidden="true" tabindex="-1"></a>          <span class="at">a=</span><span class="fu">list</span>(<span class="at">t1=</span><span class="dv">0</span>, <span class="at">t2=</span><span class="dv">0</span>, <span class="at">t3=</span><span class="dv">1</span>, <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-332"><a href="#cb38-332" aria-hidden="true" tabindex="-1"></a>          <span class="at">b=</span><span class="fu">list</span>(<span class="at">t1=</span><span class="dv">0</span>, <span class="at">t2=</span><span class="dv">0</span>, <span class="at">t3=</span><span class="dv">1</span>, <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-333"><a href="#cb38-333" aria-hidden="true" tabindex="-1"></a>        pv</span>
+<span id="cb38-334"><a href="#cb38-334" aria-hidden="true" tabindex="-1"></a>      })),</span>
+<span id="cb38-335"><a href="#cb38-335" aria-hidden="true" tabindex="-1"></a>      <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits.cat[<span class="dv">3</span><span class="sc">:</span><span class="dv">4</span>], <span class="cf">function</span>(fit){</span>
+<span id="cb38-336"><a href="#cb38-336" aria-hidden="true" tabindex="-1"></a>        <span class="fu">summary</span>(fit)<span class="sc">$</span>tTable[<span class="st">'t3:trt'</span>, <span class="st">'p-value'</span>]</span>
+<span id="cb38-337"><a href="#cb38-337" aria-hidden="true" tabindex="-1"></a>      }))</span>
+<span id="cb38-338"><a href="#cb38-338" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb38-339"><a href="#cb38-339" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-340"><a href="#cb38-340" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>))</span>
+<span id="cb38-341"><a href="#cb38-341" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-342"><a href="#cb38-342" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-343"><a href="#cb38-343" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, load_results_b, echo=FALSE}</span></span>
+<span id="cb38-344"><a href="#cb38-344" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">'2016-10-21-constrained-longitudinal-data-analysis-b.Rdata'</span>)</span>
+<span id="cb38-345"><a href="#cb38-345" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-346"><a href="#cb38-346" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-347"><a href="#cb38-347" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulated power results (%)</span></span>
+<span id="cb38-350"><a href="#cb38-350" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-351"><a href="#cb38-351" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">cbind</span>(<span class="st">'Pr(p&lt;0.05)'</span><span class="ot">=</span><span class="fu">apply</span>(results, <span class="dv">2</span>, <span class="cf">function</span>(x){</span>
+<span id="cb38-352"><a href="#cb38-352" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(x <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(x)<span class="sc">*</span><span class="dv">100</span></span>
+<span id="cb38-353"><a href="#cb38-353" aria-hidden="true" tabindex="-1"></a>})))</span>
+<span id="cb38-354"><a href="#cb38-354" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-355"><a href="#cb38-355" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-356"><a href="#cb38-356" aria-hidden="true" tabindex="-1"></a><span class="fu"># Pre-post design simulated with fixed variance of pre-post difference and various pre-post correlations</span></span>
+<span id="cb38-357"><a href="#cb38-357" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-358"><a href="#cb38-358" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulation settings</span></span>
+<span id="cb38-359"><a href="#cb38-359" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-362"><a href="#cb38-362" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-363"><a href="#cb38-363" aria-hidden="true" tabindex="-1"></a>Time <span class="ot">&lt;-</span> <span class="dv">0</span><span class="sc">:</span><span class="dv">1</span></span>
+<span id="cb38-364"><a href="#cb38-364" aria-hidden="true" tabindex="-1"></a>Beta <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.0514</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="fl">0.0514</span><span class="sc">*</span><span class="fl">0.30</span>)</span>
+<span id="cb38-365"><a href="#cb38-365" aria-hidden="true" tabindex="-1"></a>Beta.null <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">'(Intercept)'</span><span class="ot">=</span><span class="dv">1</span>, <span class="at">time=</span><span class="fl">0.0514</span>, <span class="st">'trt:time'</span><span class="ot">=</span><span class="dv">0</span>)</span>
+<span id="cb38-366"><a href="#cb38-366" aria-hidden="true" tabindex="-1"></a>corr <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.2</span>, <span class="fl">0.5</span>, <span class="fl">0.7</span>)</span>
+<span id="cb38-367"><a href="#cb38-367" aria-hidden="true" tabindex="-1"></a>n <span class="ot">&lt;-</span> <span class="dv">64</span> <span class="co"># per group</span></span>
+<span id="cb38-368"><a href="#cb38-368" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">2</span><span class="sc">*</span>n</span>
+<span id="cb38-369"><a href="#cb38-369" aria-hidden="true" tabindex="-1"></a>sd_diff <span class="ot">&lt;-</span> <span class="fl">0.0309</span></span>
+<span id="cb38-370"><a href="#cb38-370" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-371"><a href="#cb38-371" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-372"><a href="#cb38-372" aria-hidden="true" tabindex="-1"></a><span class="fu">## Analytic calculations</span></span>
+<span id="cb38-373"><a href="#cb38-373" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-376"><a href="#cb38-376" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-377"><a href="#cb38-377" aria-hidden="true" tabindex="-1"></a><span class="fu">power.t.test</span>(<span class="at">n=</span>n, <span class="at">delta=</span>Beta[<span class="st">'trt:time'</span>], <span class="at">sd=</span>sd_diff)</span>
+<span id="cb38-378"><a href="#cb38-378" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-379"><a href="#cb38-379" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-380"><a href="#cb38-380" aria-hidden="true" tabindex="-1"></a><span class="fu">## Set up data for simulation</span></span>
+<span id="cb38-381"><a href="#cb38-381" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-384"><a href="#cb38-384" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-385"><a href="#cb38-385" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> Time, <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
+<span id="cb38-386"><a href="#cb38-386" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb38-387"><a href="#cb38-387" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">model.matrix</span>(<span class="sc">~</span> id<span class="sc">+</span>trt<span class="sc">*</span>time, <span class="at">data =</span> dd0))</span>
+<span id="cb38-388"><a href="#cb38-388" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>trt)</span>
+<span id="cb38-389"><a href="#cb38-389" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0 <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta)]) <span class="sc">%*%</span> Beta</span>
+<span id="cb38-390"><a href="#cb38-390" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0.null <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(dd0[, <span class="fu">names</span>(Beta.null)]) <span class="sc">%*%</span> Beta.null</span>
+<span id="cb38-391"><a href="#cb38-391" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-392"><a href="#cb38-392" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-393"><a href="#cb38-393" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulate</span></span>
+<span id="cb38-394"><a href="#cb38-394" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-395"><a href="#cb38-395" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, eval=FALSE}</span></span>
+<span id="cb38-396"><a href="#cb38-396" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
+<span id="cb38-397"><a href="#cb38-397" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">do.call</span>(rbind, <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
+<span id="cb38-398"><a href="#cb38-398" aria-hidden="true" tabindex="-1"></a>  ll <span class="ot">&lt;-</span> <span class="fu">lapply</span>(corr, <span class="cf">function</span>(rho){</span>
+<span id="cb38-399"><a href="#cb38-399" aria-hidden="true" tabindex="-1"></a>    sd_resid <span class="ot">&lt;-</span> <span class="fu">sqrt</span>(sd_diff<span class="sc">^</span><span class="dv">2</span><span class="sc">/</span>(<span class="dv">2</span><span class="sc">*</span>(<span class="dv">1</span><span class="sc">-</span>rho)))</span>
+<span id="cb38-400"><a href="#cb38-400" aria-hidden="true" tabindex="-1"></a>    cov_resid <span class="ot">&lt;-</span> rho <span class="sc">*</span> sd_resid<span class="sc">^</span><span class="dv">2</span></span>
+<span id="cb38-401"><a href="#cb38-401" aria-hidden="true" tabindex="-1"></a>    resids <span class="ot">&lt;-</span> <span class="fu">gather</span>(</span>
+<span id="cb38-402"><a href="#cb38-402" aria-hidden="true" tabindex="-1"></a>      <span class="fu">data.frame</span>(</span>
+<span id="cb38-403"><a href="#cb38-403" aria-hidden="true" tabindex="-1"></a>        <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N,</span>
+<span id="cb38-404"><a href="#cb38-404" aria-hidden="true" tabindex="-1"></a>        <span class="fu">rmvnorm</span>(<span class="at">n=</span>N, <span class="at">mean=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">0</span>), <span class="at">sigma=</span><span class="fu">matrix</span>(<span class="fu">c</span>(sd_resid<span class="sc">^</span><span class="dv">2</span>,cov_resid,cov_resid,sd_resid<span class="sc">^</span><span class="dv">2</span>), <span class="at">nrow=</span><span class="dv">2</span>))), </span>
+<span id="cb38-405"><a href="#cb38-405" aria-hidden="true" tabindex="-1"></a>      time, e, <span class="dv">2</span><span class="sc">:</span><span class="dv">3</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb38-406"><a href="#cb38-406" aria-hidden="true" tabindex="-1"></a>      <span class="fu">mutate</span>(<span class="at">time =</span> <span class="fu">as.numeric</span>(<span class="fu">gsub</span>(<span class="st">'X'</span>, <span class="st">''</span>, time))<span class="sc">-</span><span class="dv">1</span>)</span>
+<span id="cb38-407"><a href="#cb38-407" aria-hidden="true" tabindex="-1"></a>    dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, resids, <span class="at">by=</span><span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'time'</span>))</span>
+<span id="cb38-408"><a href="#cb38-408" aria-hidden="true" tabindex="-1"></a>    dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> e)</span>
+<span id="cb38-409"><a href="#cb38-409" aria-hidden="true" tabindex="-1"></a>    dd1<span class="sc">$</span>Y.null <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0.null <span class="sc">+</span> e)</span>
+<span id="cb38-410"><a href="#cb38-410" aria-hidden="true" tabindex="-1"></a>    ddw <span class="ot">&lt;-</span> <span class="fu">merge</span>(</span>
+<span id="cb38-411"><a href="#cb38-411" aria-hidden="true" tabindex="-1"></a>      <span class="fu">subset</span>(dd1, time<span class="sc">==</span><span class="dv">0</span>, <span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'trt'</span>, <span class="st">'Y'</span>, <span class="st">'Y.null'</span>)),</span>
+<span id="cb38-412"><a href="#cb38-412" aria-hidden="true" tabindex="-1"></a>      <span class="fu">subset</span>(dd1, time<span class="sc">==</span><span class="dv">1</span>, <span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'trt'</span>, <span class="st">'Y'</span>, <span class="st">'Y.null'</span>)),</span>
+<span id="cb38-413"><a href="#cb38-413" aria-hidden="true" tabindex="-1"></a>      <span class="at">by=</span><span class="fu">c</span>(<span class="st">'id'</span>, <span class="st">'trt'</span>), <span class="at">suffixes=</span><span class="fu">c</span>(<span class="st">'.0'</span>,<span class="st">'.1'</span>)</span>
+<span id="cb38-414"><a href="#cb38-414" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb38-415"><a href="#cb38-415" aria-hidden="true" tabindex="-1"></a>    ddw<span class="sc">$</span>d <span class="ot">&lt;-</span> <span class="fu">with</span>(ddw, Y<span class="fl">.1</span><span class="sc">-</span>Y<span class="fl">.0</span>)</span>
+<span id="cb38-416"><a href="#cb38-416" aria-hidden="true" tabindex="-1"></a>    ddw<span class="sc">$</span>d.null <span class="ot">&lt;-</span> <span class="fu">with</span>(ddw, Y.null<span class="fl">.1</span><span class="sc">-</span>Y.null<span class="fl">.0</span>)</span>
+<span id="cb38-417"><a href="#cb38-417" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-418"><a href="#cb38-418" aria-hidden="true" tabindex="-1"></a>    prepost <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb38-419"><a href="#cb38-419" aria-hidden="true" tabindex="-1"></a>      <span class="at">ttest.power   =</span> <span class="fu">t.test</span>(         d<span class="sc">~</span>trt, <span class="at">data=</span>ddw)<span class="sc">$</span>p.value,</span>
+<span id="cb38-420"><a href="#cb38-420" aria-hidden="true" tabindex="-1"></a>      <span class="at">ttest.alpha   =</span> <span class="fu">t.test</span>(    d.null<span class="sc">~</span>trt, <span class="at">data=</span>ddw)<span class="sc">$</span>p.value,</span>
+<span id="cb38-421"><a href="#cb38-421" aria-hidden="true" tabindex="-1"></a>      <span class="at">ancova1.power =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(     d<span class="sc">~</span>Y<span class="fl">.0</span> <span class="sc">+</span> trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>],</span>
+<span id="cb38-422"><a href="#cb38-422" aria-hidden="true" tabindex="-1"></a>      <span class="at">ancova1.alpha =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(d.null<span class="sc">~</span>Y.null<span class="fl">.0</span> <span class="sc">+</span> trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>],</span>
+<span id="cb38-423"><a href="#cb38-423" aria-hidden="true" tabindex="-1"></a>      <span class="at">ancova2.power =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(     d<span class="sc">~</span><span class="fu">scale</span>(Y<span class="fl">.0</span>)<span class="sc">*</span>trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>],</span>
+<span id="cb38-424"><a href="#cb38-424" aria-hidden="true" tabindex="-1"></a>      <span class="at">ancova2.alpha =</span> <span class="fu">summary</span>(<span class="fu">lm</span>(d.null<span class="sc">~</span><span class="fu">scale</span>(Y.null<span class="fl">.0</span>)<span class="sc">*</span>trt, <span class="at">data=</span>ddw))<span class="sc">$</span>coef[<span class="st">'trt'</span>, <span class="st">'Pr(&gt;|t|)'</span>]</span>
+<span id="cb38-425"><a href="#cb38-425" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb38-426"><a href="#cb38-426" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-427"><a href="#cb38-427" aria-hidden="true" tabindex="-1"></a>    fits <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
+<span id="cb38-428"><a href="#cb38-428" aria-hidden="true" tabindex="-1"></a>      <span class="at">LDA.power  =</span> <span class="fu">lme</span>(     Y<span class="sc">~</span>time<span class="sc">*</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>)),</span>
+<span id="cb38-429"><a href="#cb38-429" aria-hidden="true" tabindex="-1"></a>      <span class="at">LDA.alpha  =</span> <span class="fu">lme</span>(Y.null<span class="sc">~</span>time<span class="sc">*</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>)),</span>
+<span id="cb38-430"><a href="#cb38-430" aria-hidden="true" tabindex="-1"></a>      <span class="at">cLDA.power =</span> <span class="fu">lme</span>(     Y<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>)),</span>
+<span id="cb38-431"><a href="#cb38-431" aria-hidden="true" tabindex="-1"></a>      <span class="at">cLDA.alpha =</span> <span class="fu">lme</span>(Y.null<span class="sc">~</span>time<span class="sc">+</span>time<span class="sc">:</span>trt, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id, <span class="at">data=</span>dd1, <span class="at">control=</span><span class="fu">lmeControl</span>(<span class="at">returnObject=</span><span class="cn">TRUE</span>))</span>
+<span id="cb38-432"><a href="#cb38-432" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb38-433"><a href="#cb38-433" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-434"><a href="#cb38-434" aria-hidden="true" tabindex="-1"></a>    <span class="fu">c</span>(<span class="fu">unlist</span>(prepost),</span>
+<span id="cb38-435"><a href="#cb38-435" aria-hidden="true" tabindex="-1"></a>      <span class="at">slopes =</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits, <span class="cf">function</span>(fit){</span>
+<span id="cb38-436"><a href="#cb38-436" aria-hidden="true" tabindex="-1"></a>        <span class="fu">summary</span>(fit)<span class="sc">$</span>tTable[<span class="st">'time:trt'</span>, <span class="st">'p-value'</span>]</span>
+<span id="cb38-437"><a href="#cb38-437" aria-hidden="true" tabindex="-1"></a>      })),</span>
+<span id="cb38-438"><a href="#cb38-438" aria-hidden="true" tabindex="-1"></a>      <span class="at">contrasts =</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(fits[<span class="dv">1</span><span class="sc">:</span><span class="dv">2</span>], <span class="cf">function</span>(fit){</span>
+<span id="cb38-439"><a href="#cb38-439" aria-hidden="true" tabindex="-1"></a>        pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-440"><a href="#cb38-440" aria-hidden="true" tabindex="-1"></a>          <span class="at">a=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-441"><a href="#cb38-441" aria-hidden="true" tabindex="-1"></a>          <span class="at">b=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-442"><a href="#cb38-442" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span>(<span class="fu">class</span>(pv) <span class="sc">==</span> <span class="st">'try-error'</span>){</span>
+<span id="cb38-443"><a href="#cb38-443" aria-hidden="true" tabindex="-1"></a>          fit <span class="ot">&lt;-</span> <span class="fu">update</span>(fit, <span class="at">random=</span><span class="sc">~</span><span class="dv">1</span><span class="sc">|</span>id)</span>
+<span id="cb38-444"><a href="#cb38-444" aria-hidden="true" tabindex="-1"></a>          pv <span class="ot">&lt;-</span> <span class="fu">try</span>(<span class="fu">as.numeric</span>(<span class="fu">contrast</span>(fit,</span>
+<span id="cb38-445"><a href="#cb38-445" aria-hidden="true" tabindex="-1"></a>            <span class="at">a=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">0</span>),</span>
+<span id="cb38-446"><a href="#cb38-446" aria-hidden="true" tabindex="-1"></a>            <span class="at">b=</span><span class="fu">list</span>(<span class="at">time=</span>Time[<span class="fu">length</span>(Time)], <span class="at">trt=</span><span class="dv">1</span>))<span class="sc">$</span>Pvalue), <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-447"><a href="#cb38-447" aria-hidden="true" tabindex="-1"></a>        }</span>
+<span id="cb38-448"><a href="#cb38-448" aria-hidden="true" tabindex="-1"></a>        pv</span>
+<span id="cb38-449"><a href="#cb38-449" aria-hidden="true" tabindex="-1"></a>      }))</span>
+<span id="cb38-450"><a href="#cb38-450" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb38-451"><a href="#cb38-451" aria-hidden="true" tabindex="-1"></a>  })</span>
+<span id="cb38-452"><a href="#cb38-452" aria-hidden="true" tabindex="-1"></a>  <span class="fu">names</span>(ll) <span class="ot">&lt;-</span> corr</span>
+<span id="cb38-453"><a href="#cb38-453" aria-hidden="true" tabindex="-1"></a>  <span class="fu">unlist</span>(ll)</span>
+<span id="cb38-454"><a href="#cb38-454" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>))</span>
+<span id="cb38-455"><a href="#cb38-455" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-456"><a href="#cb38-456" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-457"><a href="#cb38-457" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, load_results_c, echo=FALSE}</span></span>
+<span id="cb38-458"><a href="#cb38-458" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">'2016-10-21-constrained-longitudinal-data-analysis-c.Rdata'</span>)</span>
+<span id="cb38-459"><a href="#cb38-459" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-460"><a href="#cb38-460" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-461"><a href="#cb38-461" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulated power results (%)</span></span>
+<span id="cb38-462"><a href="#cb38-462" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-465"><a href="#cb38-465" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-466"><a href="#cb38-466" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(<span class="fu">cbind</span>(<span class="st">'Pr(p&lt;0.05)'</span><span class="ot">=</span><span class="fu">apply</span>(results, <span class="dv">2</span>, <span class="cf">function</span>(x){</span>
+<span id="cb38-467"><a href="#cb38-467" aria-hidden="true" tabindex="-1"></a>  <span class="fu">sum</span>(x <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(x)<span class="sc">*</span><span class="dv">100</span></span>
+<span id="cb38-468"><a href="#cb38-468" aria-hidden="true" tabindex="-1"></a>})))</span>
+<span id="cb38-469"><a href="#cb38-469" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-470"><a href="#cb38-470" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-471"><a href="#cb38-471" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-472"><a href="#cb38-472" aria-hidden="true" tabindex="-1"></a>So the t-test power is fixed at 80% (by design), the unconstrained LDA has nearly identical power to t-test; while ANCOVA and constrained LDA have similar power (always better power than t-test, but power decreases with increasing pre-post correlation). ANCOVA2 has similar power as ANCOVA1 (not surprising since no interaction between baseline outcome and group was simulated).</span>
+<span id="cb38-473"><a href="#cb38-473" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-474"><a href="#cb38-474" aria-hidden="true" tabindex="-1"></a>This confirms that the cLDA is preferred whenever we have two timepoints in a randomized study; just as ANCOVA is always preferred to t-test. Of course, cLDA has the added advantage of accommodating missing data.</span>
+</code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+</div></div></div></div></div>
 </div> <!-- /content -->
 
 

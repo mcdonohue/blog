@@ -1,12 +1,16 @@
 ---
 title: "Constrained vs unconstrained longitudinal data analysis"
 date: "2016-10-21"
-categories: [mixed-effects, lme, nlme, R, constrained longitudinal data analysis, power, simulation, pre-post]
+categories:
+- Longitudinal models
+- Trial design and power
+- R and software
+description: Simulation comparisons of constrained longitudinal analysis, unconstrained models, and baseline-adjusted analyses in randomized trials.
 ---
 
 # Constrained Longitudinal Data Analysis
 
-[Liang and Zeger (2000)](http://www.jstor.org/stable/25053123) describe a constrained longitudinal data analysis for comparing the time course of two randomized groups in which the model constains the two groups to share a common mean at baseline. [Lu (2010)](https://www.ncbi.nlm.nih.gov/pubmed/19764951) compared the power of this approach to a longitudinal analysis of covariance approach. We conduct a few simple simulation studies to interrogate the effect of the constraint on power to detect group differences. We do not simulate any missing data here.
+[Liang and Zeger (2000)](http://www.jstor.org/stable/25053123) describe a constrained longitudinal data analysis for comparing the time course of two randomized groups in which the model constrains the two groups to share a common mean at baseline. [Lu (2010)](https://www.ncbi.nlm.nih.gov/pubmed/19764951) compared the power of this approach to a longitudinal analysis of covariance approach. We conduct a few simple simulation studies to interrogate the effect of the constraint on power to detect group differences. We do not simulate any missing data here.
 
 ## Packages used
 

@@ -1,17 +1,32 @@
 project:
   type: website
   output-dir: docs
-  
+
 website:
-  description: "An Alzheimer's Disease biostatistics blog built with Quarto"
+  description: "Statistical methods, simulations, and R examples for Alzheimer's disease research and clinical trials."
   site-url: https://mcdonohue.github.io/blog/
-  title: "MC Donohue"
+  title: "Michael C. Donohue"
+  repo-url: https://github.com/mcdonohue/blog
   navbar:
     background: primary
     search: true
     left:
-      - text: "-"
+      - text: "Posts"
         href: index.qmd
+      - text: "Software & Code"
+        href: software.qmd
+      - text: "Publications"
+        href: https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/
+      - text: "About"
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/mcdonohue/blog
+        aria-label: "Blog source on GitHub"
+      - icon: rss
+        href: index.xml
+        aria-label: "Subscribe to the RSS feed"
+
 format:
   html:
     theme:

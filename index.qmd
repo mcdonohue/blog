@@ -1,61 +1,28 @@
 ---
 title: ""
+subtitle: "Notes on biostatistics, Alzheimer's disease, and clinical trials"
+description: "Statistical methods, simulations, and reproducible R examples for longitudinal data and clinical trials."
 listing:
+  id: posts-listing
   contents: posts
   feed: true
   sort: "date desc"
   type: default
+  fields: [date, title, description, categories]
   categories: true
   sort-ui: false
-  filter-ui: false
+  filter-ui: true
 page-layout: full
-title-block-banner: true
+title-block-banner: false
 ---
-
-**Michael C Donohue, PhD** 
-
-Professor, Department of Neurology
-
-Associate Director of Biostatistics  
-[USC Epstein Family Alzheimer's Therapeutic Research Institute](https://keck.usc.edu/atri/)  
-Co-Lead, Biostatistics Unit  
-[Alzheimer's Clinical Trial Consortium](https://www.actcinfo.org/)  
-Keck School of Medicine of [USC](https://usc.edu/)  
-[University of Southern California](https://usc.edu/)  
-9860 Mesa Rim Rd  
-San Diego, CA 92121  
-[mdonohue@usc.edu](mailto:mdonohue@usc.edu)
 
 ![](mdonohue.jpg){width="150"}
 
-## About
+I am a biostatistician and Professor of Neurology at USC's Keck School of Medicine. I develop statistical methods to understand Alzheimer's disease progression and improve the design and analysis of clinical trials.
 
-I am Professor of Neurology at the Keck School of Medicine of USC, Associate Director of Biostatistics at the USC Epstein Family Alzheimer’s Therapeutic Research Institute (ATRI), and Co-Lead of the Biostatistics Unit of the Alzheimer’s Clinical Trial Consortium (ACTC). I received my PhD in Mathematics from the University of California, San Diego.
-
-My research focuses on statistical methods for understanding Alzheimer’s disease progression and improving clinical trials. I work with longitudinal cognitive and biomarker data to model disease trajectories, predict cognitive decline, and inform the design and analysis of trials aimed at preventing or slowing disease progression. My methodological interests include mixed-effects models, missing data, clinical trial design, and evaluation of predictive models.
-
-I have contributed to clinical trials and observational studies including the Alzheimer’s Disease Neuroimaging Initiative (ADNI), the Anti-Amyloid Treatment in Asymptomatic Alzheimer’s Disease (A4) Study, and the AHEAD 3–45 Study. I also helped develop the Preclinical Alzheimer Cognitive Composite (PACC), the primary outcome measure for A4.
-
-My current interests include blood-based biomarkers, prediction of cognitive impairment, and methods for assessing what biomarkers can tell us about an individual’s disease course.
-
-## Principal Research Interests
-
-- Modelling long-term evolution of neurodegenerative diseases
-- Semiparametric and generalized linear mixed-effects models
-- Model selection
-- Clinical trials design
-- Missing data
-- Alzheimer's Disease clinical trials
-
-## Collaborative Projects
-
-- Alzheimer's Therapeutic Research Institute ([ATRI](https://keck.usc.edu/atri/))
-- Alzheimer's Clinical Trial Consortium ([ACTC](https://www.actcinfo.org/))
-- Alzheimer's Disease Neuroimaging Initiative ([ADNI](http://adni-info.org/))
-
-## Publications
-
-See [pubmed](https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/) for full list of publications
+This site collects methodological notes, simulations, and R examples. Read more [about my research](about.qmd), explore [software and companion code](software.qmd), or browse the posts below.
 
 ## Posts
 
+::: {#posts-listing}
+:::

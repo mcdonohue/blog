@@ -7,8 +7,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="dcterms.date" content="2014-04-15">
+<meta name="description" content="Analytic and simulated power for mixed models for repeated measures, with missing observations and worked examples in longpower.">
 
-<title>GLS, MMRM, and Power – MC Donohue</title>
+<title>GLS, MMRM, and Power – Michael C. Donohue</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -76,7 +77,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-f59cc608e70ce16b384b3e6fc30ca698.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e9107cd1d46477dfac17b7c00cc0fc18.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -109,7 +110,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
@@ -117,7 +118,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">MC Donohue</span>
+    <span class="navbar-title">Michael C. Donohue</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -128,7 +129,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../index.html"> 
-<span class="menu-text">-</span></a>
+<span class="menu-text">Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../software.html"> 
+<span class="menu-text">Software &amp; Code</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mcdonohue/blog"> <i class="bi bi-github" role="img" aria-label="Blog source on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img" aria-label="Subscribe to the RSS feed">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -141,16 +166,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">GLS, MMRM, and Power</h1>
-                                <div class="quarto-categories">
-                <div class="quarto-category">mixed-effects</div>
-                <div class="quarto-category">MMRM</div>
-                <div class="quarto-category">gls</div>
-                <div class="quarto-category">lme</div>
-                <div class="quarto-category">nlme</div>
-                <div class="quarto-category">R</div>
-                <div class="quarto-category">power</div>
-                <div class="quarto-category">simulation</div>
+      <div class="quarto-title-block"><div><h1 class="title">GLS, MMRM, and Power</h1><button type="button" class="btn code-tools-button dropdown-toggle" id="quarto-code-tools-menu" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi"></i> Code</button><ul class="dropdown-menu dropdown-menu-end" aria-labelelledby="quarto-code-tools-menu"><li><a id="quarto-show-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Show All Code</a></li><li><a id="quarto-hide-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Hide All Code</a></li><li><hr class="dropdown-divider"></li><li><a id="quarto-view-source" class="dropdown-item" href="javascript:void(0)" role="button">View Source</a></li></ul></div></div>
+                  <div>
+        <div class="description">
+          Analytic and simulated power for mixed models for repeated measures, with missing observations and worked examples in longpower.
+        </div>
+      </div>
+                          <div class="quarto-categories">
+                <div class="quarto-category">Longitudinal models</div>
+                <div class="quarto-category">Trial design and power</div>
+                <div class="quarto-category">R and software</div>
               </div>
                   </div>
   </div>
@@ -173,7 +198,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#power-for-mmrm" id="toc-power-for-mmrm" class="nav-link active" data-scroll-target="#power-for-mmrm">Power for MMRM</a>
+  <ul class="collapse">
+  <li><a href="#load-packages" id="toc-load-packages" class="nav-link" data-scroll-target="#load-packages">Load packages</a></li>
+  <li><a href="#simulation-settings" id="toc-simulation-settings" class="nav-link" data-scroll-target="#simulation-settings">Simulation settings</a></li>
+  <li><a href="#analytic-calculations" id="toc-analytic-calculations" class="nav-link" data-scroll-target="#analytic-calculations">Analytic calculations</a></li>
+  <li><a href="#set-up-data-for-simulation" id="toc-set-up-data-for-simulation" class="nav-link" data-scroll-target="#set-up-data-for-simulation">Set up data for simulation</a></li>
+  <li><a href="#simulate-using-parallel" id="toc-simulate-using-parallel" class="nav-link" data-scroll-target="#simulate-using-parallel">Simulate using parallel</a></li>
+  <li><a href="#simulated-power-results" id="toc-simulated-power-results" class="nav-link" data-scroll-target="#simulated-power-results">Simulated power results</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content quarto-banner-title-block" id="quarto-document-content">
 
@@ -187,17 +228,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="load-packages" class="level2">
 <h2 class="anchored" data-anchor-id="load-packages">Load packages</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(longpower)</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nlme)</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mvtnorm)</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(parallel)</span>
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(contrast)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="simulation-settings" class="level2">
 <h2 class="anchored" data-anchor-id="simulation-settings">Simulation settings</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>gls_sigma <span class="ot">&lt;-</span> <span class="dv">2</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>gls_weights <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="fl">1.5</span>, <span class="fl">1.75</span>, <span class="fl">2.0</span>)</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>placebo_mean <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)</span>
@@ -207,12 +253,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>R <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fl">0.5</span>, <span class="at">nrow =</span> <span class="dv">4</span>, <span class="at">ncol =</span> <span class="dv">4</span>)</span>
 <span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(R) <span class="ot">&lt;-</span> <span class="dv">1</span></span>
 <span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">200</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="analytic-calculations" class="level2">
 <h2 class="anchored" data-anchor-id="analytic-calculations">Analytic calculations</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">power.mmrm</span>(<span class="at">power=</span><span class="fl">0.80</span>, <span class="at">ra =</span> retention, <span class="at">Ra=</span>R, <span class="at">N=</span>N, <span class="at">sigmaa =</span> gls_sigma<span class="sc">*</span>gls_weights[<span class="dv">4</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Power for Mixed Model of Repeated Measures (Lu, Luo, &amp; Chen, 2008) 
@@ -226,7 +276,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           power = 0.8
     alternative = two.sided</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">power.t.test</span>(<span class="at">power=</span><span class="fl">0.80</span>, <span class="at">n =</span> N<span class="sc">/</span><span class="dv">2</span><span class="sc">*</span>retention[<span class="dv">4</span>], <span class="at">sd =</span> gls_sigma<span class="sc">*</span>gls_weights[<span class="dv">4</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>
      Two-sample t test power calculation 
@@ -246,6 +299,8 @@ NOTE: n is number in *each* group</code></pre>
 <section id="set-up-data-for-simulation" class="level2">
 <h2 class="anchored" data-anchor-id="set-up-data-for-simulation">Set up data for simulation</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> <span class="fu">as.factor</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">4</span>), <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Time <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(dd0<span class="sc">$</span>time)</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
@@ -258,6 +313,7 @@ NOTE: n is number in *each* group</code></pre>
 <span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0[dd0<span class="sc">$</span>trt<span class="sc">==</span><span class="dv">0</span>] <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(<span class="fu">subset</span>(dd0, trt<span class="sc">==</span><span class="dv">0</span>, <span class="fu">c</span>(<span class="st">'time1'</span>, <span class="st">'time2'</span>, </span>
 <span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>  <span class="st">'time3'</span>, <span class="st">'time4'</span>))) <span class="sc">%*%</span> placebo_mean</span>
 <span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd0, <span class="fu">aes</span>(<span class="at">x=</span>Time, <span class="at">y=</span>Y0, <span class="at">color=</span>Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -265,12 +321,15 @@ NOTE: n is number in *each* group</code></pre>
 </figure>
 </div>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(<span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, <span class="at">drop =</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>, N, <span class="at">replace=</span><span class="cn">TRUE</span>, <span class="at">p=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.7</span>))))</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(<span class="fu">t</span>(<span class="fu">rmvnorm</span>(<span class="at">n=</span>N, <span class="at">mean=</span><span class="fu">rep</span>(<span class="dv">0</span>,<span class="dv">4</span>), <span class="at">sigma=</span>gls_sigma<span class="sc">^</span><span class="dv">2</span><span class="sc">*</span><span class="fu">diag</span>(gls_weights)<span class="sc">%*%</span>R<span class="sc">%*%</span><span class="fu">diag</span>(gls_weights))))</span>
 <span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> e)</span>
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">subset</span>(dd1, Time <span class="sc">&lt;</span> drop)</span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd1, <span class="fu">aes</span>(<span class="at">x=</span>Time, <span class="at">y=</span>Y, <span class="at">color=</span>Trt, <span class="at">group =</span> id)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -278,11 +337,14 @@ NOTE: n is number in *each* group</code></pre>
 </figure>
 </div>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>fit0 <span class="ot">&lt;-</span> <span class="fu">gls</span>(Y<span class="sc">~-</span><span class="dv">1</span><span class="sc">+</span>(time1<span class="sc">+</span>time2<span class="sc">+</span>time3<span class="sc">+</span>time4)<span class="sc">+</span>(time1<span class="sc">+</span>time2<span class="sc">+</span>time3<span class="sc">+</span>time4)<span class="sc">:</span>trt, </span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> Time <span class="sc">|</span> id),</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>        <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> Time),</span>
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>        <span class="at">data=</span>dd1)</span>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit0)<span class="sc">$</span>tTable</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>               Value Std.Error    t-value      p-value
 time1     -0.2498166 0.1857705 -1.3447591 0.1791507434
@@ -294,6 +356,8 @@ time2:trt  1.5625956 0.4238492  3.6866786 0.0002452827
 time3:trt  1.3327856 0.5136925  2.5945204 0.0096761153
 time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>fit1 <span class="ot">&lt;-</span> <span class="fu">gls</span>(Y<span class="sc">~-</span><span class="dv">1</span><span class="sc">+</span>time<span class="sc">*</span>Trt, </span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> Time <span class="sc">|</span> id),</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>    <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> Time),</span>
@@ -302,6 +366,7 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
 <span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>(ctrast <span class="ot">&lt;-</span> <span class="fu">contrast</span>(fit1, </span>
 <span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">2</span>]),</span>
 <span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">1</span>])))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>gls model parameter contrast
 
@@ -311,6 +376,8 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
  1.3327868 0.5136947  0.3241710 2.3414026 2.59 681   0.0097
  2.7390986 0.6883513  1.3875528 4.0906444 3.98 681   0.0001</code></pre>
 </div>
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>newdat <span class="ot">&lt;-</span> <span class="fu">rbind</span>(</span>
 <span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">with</span>(<span class="fu">contrast</span>(fit1, <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">1</span>])),</span>
 <span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>       <span class="fu">data.frame</span>(<span class="at">time =</span> time, <span class="at">Trt =</span> Trt, <span class="at">Estimate =</span> Contrast, <span class="at">SE =</span> SE,</span>
@@ -324,6 +391,7 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
 <span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>newdat<span class="sc">$</span>Time <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(newdat<span class="sc">$</span>time)</span>
 <span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(newdat, <span class="fu">aes</span>(<span class="at">y=</span>Estimate, <span class="at">x=</span>Time, <span class="at">color =</span> Trt)) <span class="sc">+</span></span>
 <span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_smooth</span>(<span class="fu">aes</span>(<span class="at">ymax =</span> Upper, <span class="at">ymin =</span> Lower), <span class="at">stat =</span> <span class="st">'identity'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
@@ -336,6 +404,8 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
 <section id="simulate-using-parallel" class="level2">
 <h2 class="anchored" data-anchor-id="simulate-using-parallel">Simulate using parallel</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)  </span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>    dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(<span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, <span class="at">drop =</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>, N, <span class="at">replace=</span><span class="cn">TRUE</span>, <span class="at">p=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.7</span>))))</span>
@@ -344,17 +414,23 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
 <span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>    dd1 <span class="ot">&lt;-</span> <span class="fu">subset</span>(dd1, Time <span class="sc">&lt;</span> drop)</span>
 <span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>    <span class="fu">try</span>(<span class="fu">summary</span>(<span class="fu">update</span>(fit0, <span class="at">data =</span> dd1))<span class="sc">$</span>tTable[<span class="st">'time4:trt'</span>, <span class="st">'p-value'</span>], <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
 <span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 </div>
 </section>
 <section id="simulated-power-results" class="level2">
 <h2 class="anchored" data-anchor-id="simulated-power-results">Simulated power results</h2>
 <div class="cell">
+<details class="code-fold">
+<summary>Show R code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">sum</span>(results <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(results)<span class="sc">*</span><span class="dv">100</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
 <div class="cell-output cell-output-stdout">
 <pre><code>79.99</code></pre>
 </div>
 </div>
 
+
+<!-- -->
 
 </section>
 </section>
@@ -430,6 +506,57 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
         container: window.document.getElementById('quarto-embedded-source-code-modal')
       });
       clipboardModal.on('success', onCopySuccess);
+    }
+    const viewSource = window.document.getElementById('quarto-view-source') ||
+                       window.document.getElementById('quarto-code-tools-source');
+    if (viewSource) {
+      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
+      viewSource.addEventListener("click", function(e) {
+        if (sourceUrl) {
+          // rstudio viewer pane
+          if (/\bcapabilities=\b/.test(window.location)) {
+            window.open(sourceUrl);
+          } else {
+            window.location.href = sourceUrl;
+          }
+        } else {
+          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
+          modal.show();
+        }
+        return false;
+      });
+    }
+    function toggleCodeHandler(show) {
+      return function(e) {
+        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
+        for (let i=0; i<detailsSrc.length; i++) {
+          const details = detailsSrc[i].parentElement;
+          if (show) {
+            details.open = true;
+          } else {
+            details.removeAttribute("open");
+          }
+        }
+        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+        const fromCls = show ? "hidden" : "unhidden";
+        const toCls = show ? "unhidden" : "hidden";
+        for (let i=0; i<cellCodeDivs.length; i++) {
+          const codeDiv = cellCodeDivs[i];
+          if (codeDiv.classList.contains(fromCls)) {
+            codeDiv.classList.remove(fromCls);
+            codeDiv.classList.add(toCls);
+          } 
+        }
+        return false;
+      }
+    }
+    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
+    if (hideAllCode) {
+      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    }
+    const showAllCode = window.document.getElementById("quarto-show-all-code");
+    if (showAllCode) {
+      showAllCode.addEventListener("click", toggleCodeHandler(true));
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
@@ -759,7 +886,140 @@ time4:trt  2.7390980 0.6883514  3.9792145 0.0000765598</code></pre>
       }
     }
   });
-  </script>
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> GLS, MMRM, and Power</span></span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> "2014-04-15"</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="an">categories:</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a><span class="co">- Longitudinal models</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a><span class="co">- Trial design and power</span></span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a><span class="co">- R and software</span></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> Analytic and simulated power for mixed models for repeated measures, with missing observations and worked examples in longpower.</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a><span class="fu"># Power for MMRM</span></span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>We use the power calculation formula of <span class="co">[</span><span class="ot">Lu, Luo and Chen (2008)</span><span class="co">](http://dx.doi.org/10.2202/1557-4679.1098)</span> for Mixed Models of Repeated Measures, which accommodates general missing data patterns. This formula is implemented in the <span class="co">[</span><span class="ot">longpower</span><span class="co">](http://cran.r-project.org/web/packages/longpower/index.html)</span> package. We also verify the formula with a simple simulation.</span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Load packages</span></span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a><span class="in">```{r library, results='hide', message=FALSE}</span></span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(longpower)</span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(nlme)</span>
+<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mvtnorm)</span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(parallel)</span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(contrast)</span>
+<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, results='hide', echo=FALSE}</span></span>
+<span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span>opts_chunk<span class="sc">$</span><span class="fu">set</span>(<span class="at">fig.width=</span><span class="fl">1.7</span><span class="sc">*</span><span class="dv">7</span>, <span class="at">fig.height=</span><span class="dv">7</span>, <span class="at">crop=</span><span class="cn">TRUE</span>)</span>
+<span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a><span class="fu">theme_set</span>(<span class="fu">theme_bw</span>(<span class="at">base_size=</span><span class="dv">12</span>))</span>
+<span id="cb17-29"><a href="#cb17-29" aria-hidden="true" tabindex="-1"></a><span class="co"># The palette with black:</span></span>
+<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a>cbbPalette <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"#0072B2"</span>, <span class="st">"#a21933"</span>, <span class="st">"#CC79A7"</span>, <span class="st">"#000000"</span>, <span class="st">"#E69F00"</span>, <span class="st">"#56B4E9"</span>, <span class="st">"#009E73"</span>, <span class="st">"#F0E442"</span>, <span class="st">"#D55E00"</span>)</span>
+<span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a>dxpal <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"#2b8cbe"</span>, <span class="st">"#fc8d59"</span>,<span class="st">"#e34a33"</span>, <span class="st">"#fdcc8a"</span>, <span class="st">"#74a9cf"</span>)</span>
+<span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a>Palette0 <span class="ot">&lt;-</span> Palette <span class="ot">&lt;-</span> dxpal</span>
+<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>scale_colour_discrete <span class="ot">&lt;-</span> <span class="cf">function</span>(...) <span class="fu">scale_colour_manual</span>(..., <span class="at">values=</span>cbbPalette)</span>
+<span id="cb17-34"><a href="#cb17-34" aria-hidden="true" tabindex="-1"></a>scale_fill_discrete <span class="ot">&lt;-</span> <span class="cf">function</span>(...) <span class="fu">scale_fill_manual</span>(..., <span class="at">values=</span>cbbPalette)</span>
+<span id="cb17-35"><a href="#cb17-35" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-36"><a href="#cb17-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulation settings</span></span>
+<span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a><span class="in">```{r sim_settings}</span></span>
+<span id="cb17-39"><a href="#cb17-39" aria-hidden="true" tabindex="-1"></a>gls_sigma <span class="ot">&lt;-</span> <span class="dv">2</span></span>
+<span id="cb17-40"><a href="#cb17-40" aria-hidden="true" tabindex="-1"></a>gls_weights <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="fl">1.5</span>, <span class="fl">1.75</span>, <span class="fl">2.0</span>)</span>
+<span id="cb17-41"><a href="#cb17-41" aria-hidden="true" tabindex="-1"></a>placebo_mean <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>)</span>
+<span id="cb17-42"><a href="#cb17-42" aria-hidden="true" tabindex="-1"></a>active_mean <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="fl">1.5</span>, <span class="fl">1.8</span>)</span>
+<span id="cb17-43"><a href="#cb17-43" aria-hidden="true" tabindex="-1"></a>retention <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="fl">0.9</span>, <span class="fl">0.8</span>, <span class="fl">0.7</span>)</span>
+<span id="cb17-44"><a href="#cb17-44" aria-hidden="true" tabindex="-1"></a><span class="co"># compound symmetric R</span></span>
+<span id="cb17-45"><a href="#cb17-45" aria-hidden="true" tabindex="-1"></a>R <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fl">0.5</span>, <span class="at">nrow =</span> <span class="dv">4</span>, <span class="at">ncol =</span> <span class="dv">4</span>)</span>
+<span id="cb17-46"><a href="#cb17-46" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(R) <span class="ot">&lt;-</span> <span class="dv">1</span></span>
+<span id="cb17-47"><a href="#cb17-47" aria-hidden="true" tabindex="-1"></a>N <span class="ot">&lt;-</span> <span class="dv">200</span></span>
+<span id="cb17-48"><a href="#cb17-48" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-49"><a href="#cb17-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-50"><a href="#cb17-50" aria-hidden="true" tabindex="-1"></a><span class="fu">## Analytic calculations</span></span>
+<span id="cb17-51"><a href="#cb17-51" aria-hidden="true" tabindex="-1"></a><span class="in">```{r calcs}</span></span>
+<span id="cb17-52"><a href="#cb17-52" aria-hidden="true" tabindex="-1"></a><span class="fu">power.mmrm</span>(<span class="at">power=</span><span class="fl">0.80</span>, <span class="at">ra =</span> retention, <span class="at">Ra=</span>R, <span class="at">N=</span>N, <span class="at">sigmaa =</span> gls_sigma<span class="sc">*</span>gls_weights[<span class="dv">4</span>])</span>
+<span id="cb17-53"><a href="#cb17-53" aria-hidden="true" tabindex="-1"></a><span class="fu">power.t.test</span>(<span class="at">power=</span><span class="fl">0.80</span>, <span class="at">n =</span> N<span class="sc">/</span><span class="dv">2</span><span class="sc">*</span>retention[<span class="dv">4</span>], <span class="at">sd =</span> gls_sigma<span class="sc">*</span>gls_weights[<span class="dv">4</span>])</span>
+<span id="cb17-54"><a href="#cb17-54" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-55"><a href="#cb17-55" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-56"><a href="#cb17-56" aria-hidden="true" tabindex="-1"></a>The t-test delta is larger, which is expected given the conservative handling of the assumed retention rate. The MMRM makes use of partial information from dropouts.</span>
+<span id="cb17-57"><a href="#cb17-57" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-58"><a href="#cb17-58" aria-hidden="true" tabindex="-1"></a><span class="fu">## Set up data for simulation</span></span>
+<span id="cb17-59"><a href="#cb17-59" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-60"><a href="#cb17-60" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, sim_data_setup}</span></span>
+<span id="cb17-61"><a href="#cb17-61" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">expand.grid</span>(<span class="at">time =</span> <span class="fu">as.factor</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">4</span>), <span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N)</span>
+<span id="cb17-62"><a href="#cb17-62" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Time <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(dd0<span class="sc">$</span>time)</span>
+<span id="cb17-63"><a href="#cb17-63" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>trt <span class="ot">&lt;-</span> <span class="fu">ifelse</span>(dd0<span class="sc">$</span>id <span class="sc">&lt;=</span> N<span class="sc">/</span><span class="dv">2</span>, <span class="dv">0</span>, <span class="dv">1</span>)</span>
+<span id="cb17-64"><a href="#cb17-64" aria-hidden="true" tabindex="-1"></a>dd0 <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">model.matrix</span>(<span class="sc">~</span> <span class="sc">-</span><span class="dv">1</span><span class="sc">+</span>id<span class="sc">+</span>trt<span class="sc">*</span>time<span class="sc">+</span>Time, <span class="at">data =</span> dd0))</span>
+<span id="cb17-65"><a href="#cb17-65" aria-hidden="true" tabindex="-1"></a>dd0[,<span class="st">'trt:time1'</span>] <span class="ot">&lt;-</span> <span class="fu">with</span>(dd0, trt<span class="sc">*</span>time1)</span>
+<span id="cb17-66"><a href="#cb17-66" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Trt <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>trt)</span>
+<span id="cb17-67"><a href="#cb17-67" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>time <span class="ot">&lt;-</span> <span class="fu">as.factor</span>(dd0<span class="sc">$</span>Time)</span>
+<span id="cb17-68"><a href="#cb17-68" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0[dd0<span class="sc">$</span>trt<span class="sc">==</span><span class="dv">1</span>] <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(<span class="fu">subset</span>(dd0, trt<span class="sc">==</span><span class="dv">1</span>, <span class="fu">c</span>(<span class="st">'trt:time1'</span>, <span class="st">'trt:time2'</span>, </span>
+<span id="cb17-69"><a href="#cb17-69" aria-hidden="true" tabindex="-1"></a>  <span class="st">'trt:time3'</span>, <span class="st">'trt:time4'</span>))) <span class="sc">%*%</span> active_mean</span>
+<span id="cb17-70"><a href="#cb17-70" aria-hidden="true" tabindex="-1"></a>dd0<span class="sc">$</span>Y0[dd0<span class="sc">$</span>trt<span class="sc">==</span><span class="dv">0</span>] <span class="ot">&lt;-</span> <span class="fu">as.matrix</span>(<span class="fu">subset</span>(dd0, trt<span class="sc">==</span><span class="dv">0</span>, <span class="fu">c</span>(<span class="st">'time1'</span>, <span class="st">'time2'</span>, </span>
+<span id="cb17-71"><a href="#cb17-71" aria-hidden="true" tabindex="-1"></a>  <span class="st">'time3'</span>, <span class="st">'time4'</span>))) <span class="sc">%*%</span> placebo_mean</span>
+<span id="cb17-72"><a href="#cb17-72" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd0, <span class="fu">aes</span>(<span class="at">x=</span>Time, <span class="at">y=</span>Y0, <span class="at">color=</span>Trt)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb17-73"><a href="#cb17-73" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-74"><a href="#cb17-74" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)</span>
+<span id="cb17-75"><a href="#cb17-75" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(<span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, <span class="at">drop =</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>, N, <span class="at">replace=</span><span class="cn">TRUE</span>, <span class="at">p=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.7</span>))))</span>
+<span id="cb17-76"><a href="#cb17-76" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(<span class="fu">t</span>(<span class="fu">rmvnorm</span>(<span class="at">n=</span>N, <span class="at">mean=</span><span class="fu">rep</span>(<span class="dv">0</span>,<span class="dv">4</span>), <span class="at">sigma=</span>gls_sigma<span class="sc">^</span><span class="dv">2</span><span class="sc">*</span><span class="fu">diag</span>(gls_weights)<span class="sc">%*%</span>R<span class="sc">%*%</span><span class="fu">diag</span>(gls_weights))))</span>
+<span id="cb17-77"><a href="#cb17-77" aria-hidden="true" tabindex="-1"></a>dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> e)</span>
+<span id="cb17-78"><a href="#cb17-78" aria-hidden="true" tabindex="-1"></a>dd1 <span class="ot">&lt;-</span> <span class="fu">subset</span>(dd1, Time <span class="sc">&lt;</span> drop)</span>
+<span id="cb17-79"><a href="#cb17-79" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(dd1, <span class="fu">aes</span>(<span class="at">x=</span>Time, <span class="at">y=</span>Y, <span class="at">color=</span>Trt, <span class="at">group =</span> id)) <span class="sc">+</span> <span class="fu">geom_line</span>()</span>
+<span id="cb17-80"><a href="#cb17-80" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-81"><a href="#cb17-81" aria-hidden="true" tabindex="-1"></a>fit0 <span class="ot">&lt;-</span> <span class="fu">gls</span>(Y<span class="sc">~-</span><span class="dv">1</span><span class="sc">+</span>(time1<span class="sc">+</span>time2<span class="sc">+</span>time3<span class="sc">+</span>time4)<span class="sc">+</span>(time1<span class="sc">+</span>time2<span class="sc">+</span>time3<span class="sc">+</span>time4)<span class="sc">:</span>trt, </span>
+<span id="cb17-82"><a href="#cb17-82" aria-hidden="true" tabindex="-1"></a>    <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> Time <span class="sc">|</span> id),</span>
+<span id="cb17-83"><a href="#cb17-83" aria-hidden="true" tabindex="-1"></a>        <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> Time),</span>
+<span id="cb17-84"><a href="#cb17-84" aria-hidden="true" tabindex="-1"></a>        <span class="at">data=</span>dd1)</span>
+<span id="cb17-85"><a href="#cb17-85" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit0)<span class="sc">$</span>tTable</span>
+<span id="cb17-86"><a href="#cb17-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-87"><a href="#cb17-87" aria-hidden="true" tabindex="-1"></a>fit1 <span class="ot">&lt;-</span> <span class="fu">gls</span>(Y<span class="sc">~-</span><span class="dv">1</span><span class="sc">+</span>time<span class="sc">*</span>Trt, </span>
+<span id="cb17-88"><a href="#cb17-88" aria-hidden="true" tabindex="-1"></a>  <span class="at">correlation =</span> <span class="fu">corCompSymm</span>(<span class="at">form =</span> <span class="sc">~</span> Time <span class="sc">|</span> id),</span>
+<span id="cb17-89"><a href="#cb17-89" aria-hidden="true" tabindex="-1"></a>    <span class="at">weights =</span> <span class="fu">varIdent</span>(<span class="at">form =</span> <span class="sc">~</span> <span class="dv">1</span> <span class="sc">|</span> Time),</span>
+<span id="cb17-90"><a href="#cb17-90" aria-hidden="true" tabindex="-1"></a>    <span class="at">data=</span>dd1)</span>
+<span id="cb17-91"><a href="#cb17-91" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-92"><a href="#cb17-92" aria-hidden="true" tabindex="-1"></a>(ctrast <span class="ot">&lt;-</span> <span class="fu">contrast</span>(fit1, </span>
+<span id="cb17-93"><a href="#cb17-93" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">2</span>]),</span>
+<span id="cb17-94"><a href="#cb17-94" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">1</span>])))</span>
+<span id="cb17-95"><a href="#cb17-95" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-96"><a href="#cb17-96" aria-hidden="true" tabindex="-1"></a>newdat <span class="ot">&lt;-</span> <span class="fu">rbind</span>(</span>
+<span id="cb17-97"><a href="#cb17-97" aria-hidden="true" tabindex="-1"></a>  <span class="fu">with</span>(<span class="fu">contrast</span>(fit1, <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">1</span>])),</span>
+<span id="cb17-98"><a href="#cb17-98" aria-hidden="true" tabindex="-1"></a>       <span class="fu">data.frame</span>(<span class="at">time =</span> time, <span class="at">Trt =</span> Trt, <span class="at">Estimate =</span> Contrast, <span class="at">SE =</span> SE,</span>
+<span id="cb17-99"><a href="#cb17-99" aria-hidden="true" tabindex="-1"></a>                  <span class="at">Lower =</span> Lower, <span class="at">Upper =</span> Upper, <span class="st">'t-value'</span> <span class="ot">=</span> testStat, <span class="st">'p-value'</span> <span class="ot">=</span> Pvalue)</span>
+<span id="cb17-100"><a href="#cb17-100" aria-hidden="true" tabindex="-1"></a>       ),</span>
+<span id="cb17-101"><a href="#cb17-101" aria-hidden="true" tabindex="-1"></a>  <span class="fu">with</span>(<span class="fu">contrast</span>(fit1, <span class="fu">list</span>(<span class="at">time=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>time), <span class="at">Trt=</span><span class="fu">levels</span>(dd1<span class="sc">$</span>Trt)[<span class="dv">2</span>])),</span>
+<span id="cb17-102"><a href="#cb17-102" aria-hidden="true" tabindex="-1"></a>       <span class="fu">data.frame</span>(<span class="at">time =</span> time, <span class="at">Trt =</span> Trt, <span class="at">Estimate =</span> Contrast, <span class="at">SE =</span> SE,</span>
+<span id="cb17-103"><a href="#cb17-103" aria-hidden="true" tabindex="-1"></a>                  <span class="at">Lower =</span> Lower, <span class="at">Upper =</span> Upper, <span class="st">'t-value'</span> <span class="ot">=</span> testStat, <span class="st">'p-value'</span> <span class="ot">=</span> Pvalue)</span>
+<span id="cb17-104"><a href="#cb17-104" aria-hidden="true" tabindex="-1"></a>       )</span>
+<span id="cb17-105"><a href="#cb17-105" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb17-106"><a href="#cb17-106" aria-hidden="true" tabindex="-1"></a>newdat<span class="sc">$</span>Time <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(newdat<span class="sc">$</span>time)</span>
+<span id="cb17-107"><a href="#cb17-107" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(newdat, <span class="fu">aes</span>(<span class="at">y=</span>Estimate, <span class="at">x=</span>Time, <span class="at">color =</span> Trt)) <span class="sc">+</span></span>
+<span id="cb17-108"><a href="#cb17-108" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_smooth</span>(<span class="fu">aes</span>(<span class="at">ymax =</span> Upper, <span class="at">ymin =</span> Lower), <span class="at">stat =</span> <span class="st">'identity'</span>)</span>
+<span id="cb17-109"><a href="#cb17-109" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-110"><a href="#cb17-110" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-111"><a href="#cb17-111" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulate using parallel</span></span>
+<span id="cb17-112"><a href="#cb17-112" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-113"><a href="#cb17-113" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, simulations, eval=FALSE}</span></span>
+<span id="cb17-114"><a href="#cb17-114" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">20130318</span>)  </span>
+<span id="cb17-115"><a href="#cb17-115" aria-hidden="true" tabindex="-1"></a>results <span class="ot">&lt;-</span> <span class="fu">mclapply</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">10000</span>, <span class="cf">function</span>(x){</span>
+<span id="cb17-116"><a href="#cb17-116" aria-hidden="true" tabindex="-1"></a>    dd1 <span class="ot">&lt;-</span> <span class="fu">merge</span>(dd0, <span class="fu">data.frame</span>(<span class="at">id =</span> <span class="dv">1</span><span class="sc">:</span>N, <span class="at">drop =</span> <span class="fu">sample</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>, N, <span class="at">replace=</span><span class="cn">TRUE</span>, <span class="at">p=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.1</span>,<span class="fl">0.7</span>))))</span>
+<span id="cb17-117"><a href="#cb17-117" aria-hidden="true" tabindex="-1"></a>    dd1<span class="sc">$</span>e <span class="ot">&lt;-</span> <span class="fu">as.numeric</span>(<span class="fu">t</span>(<span class="fu">rmvnorm</span>(<span class="at">n=</span>N, <span class="at">mean=</span><span class="fu">rep</span>(<span class="dv">0</span>,<span class="dv">4</span>), <span class="at">sigma=</span>gls_sigma<span class="sc">^</span><span class="dv">2</span><span class="sc">*</span><span class="fu">diag</span>(gls_weights)<span class="sc">%*%</span>R<span class="sc">%*%</span><span class="fu">diag</span>(gls_weights))))</span>
+<span id="cb17-118"><a href="#cb17-118" aria-hidden="true" tabindex="-1"></a>    dd1<span class="sc">$</span>Y <span class="ot">&lt;-</span> <span class="fu">with</span>(dd1, Y0 <span class="sc">+</span> e)</span>
+<span id="cb17-119"><a href="#cb17-119" aria-hidden="true" tabindex="-1"></a>    dd1 <span class="ot">&lt;-</span> <span class="fu">subset</span>(dd1, Time <span class="sc">&lt;</span> drop)</span>
+<span id="cb17-120"><a href="#cb17-120" aria-hidden="true" tabindex="-1"></a>    <span class="fu">try</span>(<span class="fu">summary</span>(<span class="fu">update</span>(fit0, <span class="at">data =</span> dd1))<span class="sc">$</span>tTable[<span class="st">'time4:trt'</span>, <span class="st">'p-value'</span>], <span class="at">silent =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb17-121"><a href="#cb17-121" aria-hidden="true" tabindex="-1"></a>}, <span class="at">mc.cores =</span> <span class="dv">10</span>)</span>
+<span id="cb17-122"><a href="#cb17-122" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-123"><a href="#cb17-123" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-124"><a href="#cb17-124" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, load_results, echo=FALSE}</span></span>
+<span id="cb17-125"><a href="#cb17-125" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">'2014-04-15-gls-mmrm-power-calcs.Rdata'</span>)</span>
+<span id="cb17-126"><a href="#cb17-126" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb17-127"><a href="#cb17-127" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-128"><a href="#cb17-128" aria-hidden="true" tabindex="-1"></a><span class="fu">## Simulated power results</span></span>
+<span id="cb17-129"><a href="#cb17-129" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-130"><a href="#cb17-130" aria-hidden="true" tabindex="-1"></a><span class="in">```{r, sim_results}</span></span>
+<span id="cb17-131"><a href="#cb17-131" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="fu">sum</span>(results <span class="sc">&lt;</span> <span class="fl">0.05</span>)<span class="sc">/</span><span class="fu">length</span>(results)<span class="sc">*</span><span class="dv">100</span>)</span>
+<span id="cb17-132"><a href="#cb17-132" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+</div></div></div></div></div>
 </div> <!-- /content -->
 
 

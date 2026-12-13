@@ -1,10 +1,13 @@
 ---
 title: "grace: Growth curves by Alternating Conditional Expectation"
 date: "2012-07-18"
-categories: [disease time, grace]
+categories:
+- Longitudinal models
+- R and software
 format:
   html:
     toc: true
+description: Estimating long-term multivariate growth curves from short-term observations, illustrated with animations of the ACE algorithm.
 ---
 
 ## Estimating long-term progression from short-term data
@@ -71,7 +74,7 @@ animation <- image_animate(image_join(imgs), fps = 1)
 animation
 ```
 
-# Alzheimer's Disease Data (Apoe $\epsilon4+$)]
+# Alzheimer's disease data (APOE $\epsilon4+$)
 
 ## Fit
 

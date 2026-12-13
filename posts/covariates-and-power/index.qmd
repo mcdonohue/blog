@@ -1,7 +1,10 @@
 ---
 title: "Covariates and Power"
 date: "2013-05-14"
-categories: [covariates, power, simulation]
+categories:
+- Trial design and power
+- R and software
+description: A simple simulation comparing treatment-effect estimates and power with and without adjustment for a prognostic covariate.
 ---
 
 We run some simple simulations to demonstrate the effect of covariates on power.

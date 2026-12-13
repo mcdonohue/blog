@@ -1,8 +1,17 @@
-# options specified here will apply to all posts in this folder
+# Options inherited by posts in this folder.
 
-# freeze computational output
-# (see https://quarto.org/docs/projects/code-execution.html#freeze)
+# Reuse existing computational output during project renders.
 freeze: true
 
-# Enable banner style title blocks
+# Enable banner style title blocks.
 title-block-banner: true
+
+# Keep long examples readable while making their source easy to inspect.
+format:
+  html:
+    code-fold: true
+    code-summary: "Show R code"
+    code-tools: true
+    code-copy: true
+    toc: true
+    toc-depth: 2

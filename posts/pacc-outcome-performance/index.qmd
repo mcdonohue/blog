@@ -2,7 +2,9 @@
 title: "Biomarker associations and outcome performance in preclinical Alzheimer's disease trials"
 description: "A biomarker-tilted resampling framework for comparing preclinical Alzheimer disease trial outcomes, applied to the A4 Study: the PACC is more closely aligned with P-tau217 than CDR Global progression and has greater power under biomarker-based simulated treatment effects."
 date: "2026-12-13"
-categories: [preclinical AD, PACC, P-tau217, clinical trial simulation, A4]
+categories:
+- Trial design and power
+- Biomarkers and prediction
 params:
   refit: false   # true refits the models; see reproduce.sh
 prefer-html: true

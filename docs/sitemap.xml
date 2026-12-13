@@ -1,43 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://mcdonohue.github.io/blog/software.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
+  </url>
+  <url>
     <loc>https://mcdonohue.github.io/blog/readme.html</loc>
-    <lastmod>2026-03-23T20:48:53.789Z</lastmod>
+    <lastmod>2026-12-13T19:26:16.000Z</lastmod>
   </url>
   <url>
     <loc>https://mcdonohue.github.io/blog/posts/covariates-and-power/index.html</loc>
-    <lastmod>2026-03-20T01:22:47.654Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcdonohue.github.io/blog/posts/aaic-2016-toronto/index.html</loc>
-    <lastmod>2026-03-20T00:22:00.711Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcdonohue.github.io/blog/posts/gls-mmrm-power/index.html</loc>
-    <lastmod>2026-03-20T00:18:58.773Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcdonohue.github.io/blog/posts/design-artifacts/index.html</loc>
-    <lastmod>2026-10-12T14:06:30.515Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcdonohue.github.io/blog/posts/grace/index.html</loc>
-    <lastmod>2026-03-20T01:21:01.557Z</lastmod>
-  </url>
-  <url>
-    <loc>https://mcdonohue.github.io/blog/posts/constrained-longitudinal-data-analysis/index.html</loc>
-    <lastmod>2026-03-20T00:29:15.328Z</lastmod>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
   </url>
   <url>
     <loc>https://mcdonohue.github.io/blog/posts/gls-mmrm-missing-data/index.html</loc>
-    <lastmod>2026-03-20T00:13:12.322Z</lastmod>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
   </url>
   <url>
-    <loc>https://mcdonohue.github.io/blog/index.html</loc>
-    <lastmod>2026-03-20T01:32:51.691Z</lastmod>
+    <loc>https://mcdonohue.github.io/blog/posts/constrained-longitudinal-data-analysis/index.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcdonohue.github.io/blog/posts/grace/index.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcdonohue.github.io/blog/posts/design-artifacts/index.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcdonohue.github.io/blog/posts/gls-mmrm-power/index.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcdonohue.github.io/blog/posts/aaic-2016-toronto/index.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
   </url>
   <url>
     <loc>https://mcdonohue.github.io/blog/posts/pacc-outcome-performance/index.html</loc>
-    <lastmod>2026-12-13T18:56:11.159Z</lastmod>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcdonohue.github.io/blog/index.html</loc>
+    <lastmod>2026-12-13T20:33:01.410Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mcdonohue.github.io/blog/about.html</loc>
+    <lastmod>2026-12-13T19:25:26.000Z</lastmod>
   </url>
 </urlset>

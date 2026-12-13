@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Statistical methods, simulations, and reproducible R examples for longitudinal data and clinical trials.">
 
-<title>MC Donohue</title>
+<title>Michael C. Donohue</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -73,20 +74,20 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-posts-listing .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-posts-listing'] = new List('listing-posts-listing', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -131,17 +132,17 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
-<link rel="alternate" type="application/rss+xml" title="MC Donohue" href="index.xml" data-external="1"></head>
+<link rel="alternate" type="application/rss+xml" title="Michael C. Donohue" href="index.xml" data-external="1"></head>
 
 <body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">MC Donohue</span>
+    <span class="navbar-title">Michael C. Donohue</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -152,7 +153,31 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">-</span></a>
+<span class="menu-text">Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./software.html"> 
+<span class="menu-text">Software &amp; Code</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mcdonohue/blog"> <i class="bi bi-github" role="img" aria-label="Blog source on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="./index.xml"> <i class="bi bi-rss" role="img" aria-label="Subscribe to the RSS feed">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -162,106 +187,62 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block"></header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="QTQ=">A4 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QUFJQzIwMTY=">AAIC2016 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y2xpbmljYWwlMjB0cmlhbCUyMHNpbXVsYXRpb24=">clinical trial simulation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29tcG9zaXRlcw==">composites <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29uc3RyYWluZWQlMjBsb25naXR1ZGluYWwlMjBkYXRhJTIwYW5hbHlzaXM=">constrained longitudinal data analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y292YXJpYXRlcw==">covariates <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y3Jvc3MtdmFsaWRhdGlvbg==">cross-validation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="ZGlzZWFzZSUyMHRpbWU=">disease time <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z2xz">gls <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R0xT">GLS <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Z3JhY2U=">grace <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bG1l">lme <span class="quarto-category-count">(3)</span></div><div class="category" data-category="bWl4ZWQtZWZmZWN0cw==">mixed-effects <span class="quarto-category-count">(3)</span></div><div class="category" data-category="TU1STQ==">MMRM <span class="quarto-category-count">(2)</span></div><div class="category" data-category="bmxtZQ==">nlme <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UC10YXUyMTc=">P-tau217 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UEFDQw==">PACC <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cG93ZXI=">power <span class="quarto-category-count">(3)</span></div><div class="category" data-category="cHJlLXBvc3Q=">pre-post <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHJlY2xpbmNhbCUyMEFE">preclincal AD <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHJlY2xpbmljYWwlMjBBRA==">preclinical AD <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(3)</span></div><div class="category" data-category="c2ltdWxhdGlvbg==">simulation <span class="quarto-category-count">(3)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(8)</span></div><div class="category" data-category="QmlvbWFya2VycyUyMGFuZCUyMHByZWRpY3Rpb24=">Biomarkers and prediction <span class="quarto-category-count">(3)</span></div><div class="category" data-category="TG9uZ2l0dWRpbmFsJTIwbW9kZWxz">Longitudinal models <span class="quarto-category-count">(5)</span></div><div class="category" data-category="TWlzc2luZyUyMGRhdGE=">Missing data <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UiUyMGFuZCUyMHNvZnR3YXJl">R and software <span class="quarto-category-count">(5)</span></div><div class="category" data-category="VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlcg==">Trial design and power <span class="quarto-category-count">(5)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<p class="subtitle lead">Notes on biostatistics, Alzheimer’s disease, and clinical trials</p>
+</div>
+
+<div>
+  <div class="description">
+    Statistical methods, simulations, and reproducible R examples for longitudinal data and clinical trials.
+  </div>
+</div>
 
 
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
 
 
-<p><strong>Michael C Donohue, PhD</strong></p>
-<p>Professor, Department of Neurology</p>
-<p>Associate Director of Biostatistics<br>
-<a href="https://keck.usc.edu/atri/">USC Epstein Family Alzheimer’s Therapeutic Research Institute</a><br>
-Co-Lead, Biostatistics Unit<br>
-<a href="https://www.actcinfo.org/">Alzheimer’s Clinical Trial Consortium</a><br>
-Keck School of Medicine of <a href="https://usc.edu/">USC</a><br>
-<a href="https://usc.edu/">University of Southern California</a><br>
-9860 Mesa Rim Rd<br>
-San Diego, CA 92121<br>
-<a href="mailto:mdonohue@usc.edu">mdonohue@usc.edu</a></p>
+</header>
+
+
 <p><img src="mdonohue.jpg" class="img-fluid" width="150"></p>
-<section id="about" class="level2">
-<h2 class="anchored" data-anchor-id="about">About</h2>
-<p>Michael Donohue is Professor of Neurology at the Keck School of Medicine and Associate Director of Biostatistics at the Epstein Family Alzheimer’s Therapeutic Research Institute (ATRI). He received his PhD in Mathematics from the University of California, San Diego. Dr.&nbsp;Donohue applies novel statistical methods to data from natural history studies and clinical trials to better understand the multivariate course of markers of Alzheimer’s progression, and design innovative clinical trials to prevent or slow the progression of disease. He has studied the risk of cognitive decline associated with elevated brain amyloid in cognitively normal individuals; and helped design the first intervention in asymptomatic Alzheimer’s, the Anti-Amyloid Treatment for Asymptomatic Alzheimer’s (the A4 Study; in collaboration with Eli Lilly), and its primary outcome measure, the Preclinical Alzheimer Cognitive Composite. He has been awarded grants to develop innovative statistical approaches for Alzheimer’s from the National Institute on Aging; the Alzheimer’s Association, Michael J. Fox Foundation, and W. Garfield Weston Foundation; and the Clinical and Translation Research Institute of the University of California, San Diego</p>
-</section>
-<section id="principal-research-interests" class="level2">
-<h2 class="anchored" data-anchor-id="principal-research-interests">Principal Research Interests</h2>
-<ul>
-<li>Modelling long-term evolution of neurodegenerative diseases</li>
-<li>Semiparametric and generalized linear mixed-effects models</li>
-<li>Model selection</li>
-<li>Clinical trials design</li>
-<li>Missing data</li>
-<li>Alzheimer’s Disease clinical trials</li>
-</ul>
-</section>
-<section id="collaborative-projects" class="level2">
-<h2 class="anchored" data-anchor-id="collaborative-projects">Collaborative Projects</h2>
-<ul>
-<li>Alzheimer’s Therapeutic Research Institute (<a href="https://keck.usc.edu/atri/">ATRI</a>)</li>
-<li>Alzheimer’s Clinical Trial Consortium (<a href="https://www.actcinfo.org/">ACTC</a>)</li>
-<li>Alzheimer’s Disease Neuroimaging Initiative (<a href="http://adni-info.org/">ADNI</a>)</li>
-</ul>
-</section>
-<section id="publications" class="level2">
-<h2 class="anchored" data-anchor-id="publications">Publications</h2>
-<p>See <a href="https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/">pubmed</a> for full list of publications</p>
-</section>
+<p>I am a biostatistician and Professor of Neurology at USC’s Keck School of Medicine. I develop statistical methods to understand Alzheimer’s disease progression and improve the design and analysis of clinical trials.</p>
+<p>This site collects methodological notes, simulations, and R examples. Read more <a href="./about.html">about my research</a>, explore <a href="./software.html">software and companion code</a>, or browse the posts below.</p>
 <section id="posts" class="level2">
 <h2 class="anchored" data-anchor-id="posts">Posts</h2>
-
-
-
-</section>
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div id="listing-posts-listing" class="quarto-listing quarto-listing-container-default">
+<div class="listing-actions-group">
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1791813990515" data-listing-reading-time-sort="69" data-listing-word-count-sort="13713">
-<div class="thumbnail"><a href="./posts/design-artifacts/index.html" class="no-external">
-
-<p class="card-img-top"><img src="posts/design-artifacts/fig-onset-age-kadrc-1.png"  class="thumbnail-image card-img"/></p>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./posts/design-artifacts/index.html" class="no-external">Predicting the age of Alzheimer’s symptom onset from a blood test: evaluating a prognostic claim</a>
-</h3>
-<div class="delink listing-description"><a href="./posts/design-artifacts/index.html" class="no-external">
-<p>Plasma p-tau217 ‘clock’ predictions of symptom onset owe their accuracy to age shared between predictor and outcome, not to the biomarker. Companion code for Insel &amp; Donohue (medRxiv 2026).</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./posts/design-artifacts/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="cHJlY2xpbmljYWwlMjBBRCUyQ1BBQ0MlMkNQLXRhdTIxNyUyQ2NsaW5pY2FsJTIwdHJpYWwlMjBzaW11bGF0aW9uJTJDQTQ=" data-listing-date-sort="1797148800000" data-listing-file-modified-sort="1797188171159" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="149" data-listing-word-count-sort="29660">
-<div class="thumbnail"><a href="./posts/pacc-outcome-performance/index.html" class="no-external">
-
-<p class="card-img-top"><img src="posts/pacc-outcome-performance/fig-schematic.png"  class="thumbnail-image card-img"/></p>
-
-</a></div>
+<div class="quarto-post image-right" data-index="0" data-categories="VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlciUyQ0Jpb21hcmtlcnMlMjBhbmQlMjBwcmVkaWN0aW9u" data-listing-date-sort="1797148800000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="149" data-listing-word-count-sort="29657">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/pacc-outcome-performance/index.html" class="no-external">Biomarker associations and outcome performance in preclinical Alzheimer’s disease trials</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('cHJlY2xpbmljYWwlMjBBRA=='); return false;">preclinical AD</div>
+<div class="listing-category" onclick="window.quartoListingCategory('VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlcg=='); return false;">Trial design and power</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('UEFDQw=='); return false;">PACC</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UC10YXUyMTc='); return false;">P-tau217</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y2xpbmljYWwlMjB0cmlhbCUyMHNpbXVsYXRpb24='); return false;">clinical trial simulation</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QTQ='); return false;">A4</div>
+<div class="listing-category" onclick="window.quartoListingCategory('QmlvbWFya2VycyUyMGFuZCUyMHByZWRpY3Rpb24='); return false;">Biomarkers and prediction</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/pacc-outcome-performance/index.html" class="no-external">
@@ -276,37 +257,46 @@ Dec 13, 2026
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="bWl4ZWQtZWZmZWN0cyUyQ2xtZSUyQ25sbWUlMkNSJTJDY29uc3RyYWluZWQlMjBsb25naXR1ZGluYWwlMjBkYXRhJTIwYW5hbHlzaXMlMkNwb3dlciUyQ3NpbXVsYXRpb24lMkNwcmUtcG9zdA==" data-listing-date-sort="1477033200000" data-listing-file-modified-sort="1773966555328" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2080">
-<div class="thumbnail"><a href="./posts/constrained-longitudinal-data-analysis/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="QmlvbWFya2VycyUyMGFuZCUyMHByZWRpY3Rpb24lMkNMb25naXR1ZGluYWwlMjBtb2RlbHM=" data-listing-date-sort="1774422000000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="69" data-listing-word-count-sort="13713">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/design-artifacts/index.html" class="no-external">Predicting the age of Alzheimer’s symptom onset from a blood test: evaluating a prognostic claim</a>
+</h3>
+<div class="listing-categories">
 
-<p class="card-img-top"><img src="posts/constrained-longitudinal-data-analysis/index_files/figure-html/sim_data_setup-1.png"  class="thumbnail-image card-img"/></p>
+<div class="listing-category" onclick="window.quartoListingCategory('QmlvbWFya2VycyUyMGFuZCUyMHByZWRpY3Rpb24='); return false;">Biomarkers and prediction</div>
 
+<div class="listing-category" onclick="window.quartoListingCategory('TG9uZ2l0dWRpbmFsJTIwbW9kZWxz'); return false;">Longitudinal models</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/design-artifacts/index.html" class="no-external">
+<p>An evaluation of plasma p-tau217 clock predictions, separating biomarker information from shared age components and study-design constraints.</p>
 </a></div>
+</div>
+<div class="metadata">
+<a href="./posts/design-artifacts/index.html" class="no-external">
+<div class="listing-date">
+Mar 25, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="TG9uZ2l0dWRpbmFsJTIwbW9kZWxzJTJDVHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlciUyQ1IlMjBhbmQlMjBzb2Z0d2FyZQ==" data-listing-date-sort="1477033200000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2080">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/constrained-longitudinal-data-analysis/index.html" class="no-external">Constrained vs unconstrained longitudinal data analysis</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('bWl4ZWQtZWZmZWN0cw=='); return false;">mixed-effects</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TG9uZ2l0dWRpbmFsJTIwbW9kZWxz'); return false;">Longitudinal models</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('bG1l'); return false;">lme</div>
+<div class="listing-category" onclick="window.quartoListingCategory('VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlcg=='); return false;">Trial design and power</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('bmxtZQ=='); return false;">nlme</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y29uc3RyYWluZWQlMjBsb25naXR1ZGluYWwlMjBkYXRhJTIwYW5hbHlzaXM='); return false;">constrained longitudinal data analysis</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG93ZXI='); return false;">power</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c2ltdWxhdGlvbg=='); return false;">simulation</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHJlLXBvc3Q='); return false;">pre-post</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UiUyMGFuZCUyMHNvZnR3YXJl'); return false;">R and software</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/constrained-longitudinal-data-analysis/index.html" class="no-external">
-Liang and Zeger (2000) describe a constrained longitudinal data analysis for comparing the time course of two randomized groups in which the model constains the two groups…
+<p>Simulation comparisons of constrained longitudinal analysis, unconstrained models, and baseline-adjusted analyses in randomized trials.</p>
 </a></div>
 </div>
 <div class="metadata">
@@ -317,29 +307,20 @@ Oct 21, 2016
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="QUFJQzIwMTYlMkNjb21wb3NpdGVzJTJDY3Jvc3MtdmFsaWRhdGlvbiUyQ3ByZWNsaW5jYWwlMjBBRA==" data-listing-date-sort="1469430000000" data-listing-file-modified-sort="1773966120711" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="13">
-<div class="thumbnail"><a href="./posts/aaic-2016-toronto/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="3" data-categories="QmlvbWFya2VycyUyMGFuZCUyMHByZWRpY3Rpb24lMkNUcmlhbCUyMGRlc2lnbiUyMGFuZCUyMHBvd2Vy" data-listing-date-sort="1469430000000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="13">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/aaic-2016-toronto/index.html" class="no-external">Cross-Validation of Optimized Composites for Preclinical Alzheimer’s</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('QUFJQzIwMTY='); return false;">AAIC2016</div>
+<div class="listing-category" onclick="window.quartoListingCategory('QmlvbWFya2VycyUyMGFuZCUyMHByZWRpY3Rpb24='); return false;">Biomarkers and prediction</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('Y29tcG9zaXRlcw=='); return false;">composites</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y3Jvc3MtdmFsaWRhdGlvbg=='); return false;">cross-validation</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHJlY2xpbmNhbCUyMEFE'); return false;">preclincal AD</div>
+<div class="listing-category" onclick="window.quartoListingCategory('VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlcg=='); return false;">Trial design and power</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/aaic-2016-toronto/index.html" class="no-external">
-Slides from PIA Day at AAIC 2016: Clinical Trials Advancement and Methods
+<p>AAIC 2016 slides and a poster on cross-validation of optimized cognitive composites for preclinical Alzheimer’s disease.</p>
 </a></div>
 </div>
 <div class="metadata">
@@ -350,37 +331,22 @@ Jul 25, 2016
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="bWl4ZWQtZWZmZWN0cyUyQ01NUk0lMkNnbHMlMkNsbWUlMkNubG1lJTJDUiUyQ3Bvd2VyJTJDc2ltdWxhdGlvbg==" data-listing-date-sort="1397545200000" data-listing-file-modified-sort="1773965938773" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="499">
-<div class="thumbnail"><a href="./posts/gls-mmrm-power/index.html" class="no-external">
-
-<p class="card-img-top"><img src="posts/gls-mmrm-power/index_files/figure-html/sim_data_setup-1.png"  class="thumbnail-image card-img"/></p>
-
-</a></div>
+<div class="quarto-post image-right" data-index="4" data-categories="TG9uZ2l0dWRpbmFsJTIwbW9kZWxzJTJDVHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlciUyQ1IlMjBhbmQlMjBzb2Z0d2FyZQ==" data-listing-date-sort="1397545200000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="499">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/gls-mmrm-power/index.html" class="no-external">GLS, MMRM, and Power</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('bWl4ZWQtZWZmZWN0cw=='); return false;">mixed-effects</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TG9uZ2l0dWRpbmFsJTIwbW9kZWxz'); return false;">Longitudinal models</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TU1STQ=='); return false;">MMRM</div>
+<div class="listing-category" onclick="window.quartoListingCategory('VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlcg=='); return false;">Trial design and power</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('Z2xz'); return false;">gls</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bG1l'); return false;">lme</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmxtZQ=='); return false;">nlme</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('cG93ZXI='); return false;">power</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c2ltdWxhdGlvbg=='); return false;">simulation</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UiUyMGFuZCUyMHNvZnR3YXJl'); return false;">R and software</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/gls-mmrm-power/index.html" class="no-external">
-We use the power calculation formula of Lu, Luo and Chen (2008) for Mixed Models of Repeated Measures, which accomodates general missing data patterns. This formula is…
+<p>Analytic and simulated power for mixed models for repeated measures, with missing observations and worked examples in longpower.</p>
 </a></div>
 </div>
 <div class="metadata">
@@ -391,27 +357,20 @@ Apr 15, 2014
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="Y292YXJpYXRlcyUyQ3Bvd2VyJTJDc2ltdWxhdGlvbg==" data-listing-date-sort="1368514800000" data-listing-file-modified-sort="1773969767654" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="312">
-<div class="thumbnail"><a href="./posts/covariates-and-power/index.html" class="no-external">
-
-<p class="card-img-top"><img src="posts/covariates-and-power/index_files/figure-html/plot1-1.png"  class="thumbnail-image card-img"/></p>
-
-</a></div>
+<div class="quarto-post image-right" data-index="5" data-categories="VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlciUyQ1IlMjBhbmQlMjBzb2Z0d2FyZQ==" data-listing-date-sort="1368514800000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="312">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/covariates-and-power/index.html" class="no-external">Covariates and Power</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('Y292YXJpYXRlcw=='); return false;">covariates</div>
+<div class="listing-category" onclick="window.quartoListingCategory('VHJpYWwlMjBkZXNpZ24lMjBhbmQlMjBwb3dlcg=='); return false;">Trial design and power</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('cG93ZXI='); return false;">power</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c2ltdWxhdGlvbg=='); return false;">simulation</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UiUyMGFuZCUyMHNvZnR3YXJl'); return false;">R and software</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/covariates-and-power/index.html" class="no-external">
-We run some simple simulations to demonstrate the effect of covariates on power.
+<p>A simple simulation comparing treatment-effect estimates and power with and without adjustment for a prognostic covariate.</p>
 </a></div>
 </div>
 <div class="metadata">
@@ -422,33 +381,22 @@ May 14, 2013
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="R0xTJTJDTU1STSUyQ21peGVkLWVmZmVjdHMlMkNsbWUlMkNubG1lJTJDUg==" data-listing-date-sort="1367823600000" data-listing-file-modified-sort="1773965592322" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="515">
-<div class="thumbnail"><a href="./posts/gls-mmrm-missing-data/index.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="6" data-categories="TG9uZ2l0dWRpbmFsJTIwbW9kZWxzJTJDTWlzc2luZyUyMGRhdGElMkNSJTIwYW5kJTIwc29mdHdhcmU=" data-listing-date-sort="1367823600000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="532">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/gls-mmrm-missing-data/index.html" class="no-external">GLS, MMRM, and Missing Data</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('R0xT'); return false;">GLS</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TG9uZ2l0dWRpbmFsJTIwbW9kZWxz'); return false;">Longitudinal models</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('TU1STQ=='); return false;">MMRM</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TWlzc2luZyUyMGRhdGE='); return false;">Missing data</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('bWl4ZWQtZWZmZWN0cw=='); return false;">mixed-effects</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bG1l'); return false;">lme</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bmxtZQ=='); return false;">nlme</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UiUyMGFuZCUyMHNvZnR3YXJl'); return false;">R and software</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/gls-mmrm-missing-data/index.html" class="no-external">
-The <code>gls</code> routine in the <code>nlme</code> package is sensitive to the data order when using <code>corCompSymm</code>, particularly when data is missing. This is alluded to in the <code>corCompSymm</code> documentat…
+<p>Why an explicit visit index matters for an unstructured correlation model in nlme, especially when visits are missing.</p>
 </a></div>
 </div>
 <div class="metadata">
@@ -459,25 +407,20 @@ May 6, 2013
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="ZGlzZWFzZSUyMHRpbWUlMkNncmFjZQ==" data-listing-date-sort="1342594800000" data-listing-file-modified-sort="1773969661557" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="412">
-<div class="thumbnail"><a href="./posts/grace/index.html" class="no-external">
-
-<p class="card-img-top"><img src="posts/grace/index_files/figure-html/am-fit-1.gif"  class="thumbnail-image card-img"/></p>
-
-</a></div>
+<div class="quarto-post image-right" data-index="7" data-categories="TG9uZ2l0dWRpbmFsJTIwbW9kZWxzJTJDUiUyMGFuZCUyMHNvZnR3YXJl" data-listing-date-sort="1342594800000" data-listing-file-modified-sort="1797189926000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="412">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./posts/grace/index.html" class="no-external">grace: Growth curves by Alternating Conditional Expectation</a>
 </h3>
 <div class="listing-categories">
 
-<div class="listing-category" onclick="window.quartoListingCategory('ZGlzZWFzZSUyMHRpbWU='); return false;">disease time</div>
+<div class="listing-category" onclick="window.quartoListingCategory('TG9uZ2l0dWRpbmFsJTIwbW9kZWxz'); return false;">Longitudinal models</div>
 
-<div class="listing-category" onclick="window.quartoListingCategory('Z3JhY2U='); return false;">grace</div>
+<div class="listing-category" onclick="window.quartoListingCategory('UiUyMGFuZCUyMHNvZnR3YXJl'); return false;">R and software</div>
 
 </div>
 <div class="delink listing-description"><a href="./posts/grace/index.html" class="no-external">
-Diseases that progress over long periods of time are often studied by observing cohorts at different stages of disease for shorter periods of time. We apply an Alternating…
+<p>Estimating long-term multivariate growth curves from short-term observations, illustrated with animations of the ACE algorithm.</p>
 </a></div>
 </div>
 <div class="metadata">
@@ -490,7 +433,13 @@ Jul 18, 2012
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

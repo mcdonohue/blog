@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>readme – MC Donohue</title>
+<title>readme – Michael C. Donohue</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -19,6 +19,41 @@ ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -81,7 +116,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">MC Donohue</span>
+    <span class="navbar-title">Michael C. Donohue</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -92,7 +127,31 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="./index.html"> 
-<span class="menu-text">-</span></a>
+<span class="menu-text">Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./software.html"> 
+<span class="menu-text">Software &amp; Code</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.ncbi.nlm.nih.gov/myncbi/michael.donohue.1/bibliography/public/"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mcdonohue/blog"> <i class="bi bi-github" role="img" aria-label="Blog source on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="./index.xml"> <i class="bi bi-rss" role="img" aria-label="Subscribe to the RSS feed">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -112,33 +171,53 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<!-- 
+<section id="michael-c.-donohues-blog" class="level1">
+<h1>Michael C. Donohue’s blog</h1>
+<p>Statistical methods, simulations, and R examples for Alzheimer’s disease research and clinical trials.</p>
+<ul>
+<li><a href="https://mcdonohue.github.io/blog/">Read the blog</a></li>
+<li><a href="https://github.com/mcdonohue/blog/tree/main/posts/">Browse post sources</a></li>
+</ul>
+<section id="edit-the-site" class="level2">
+<h2 class="anchored" data-anchor-id="edit-the-site">Edit the site</h2>
+<ul>
+<li><code>index.qmd</code>: short introduction and post listing.</li>
+<li><code>about.qmd</code>: biography and contact links.</li>
+<li><code>software.qmd</code>: packages, tutorials, and companion analyses.</li>
+<li><code>_quarto.yml</code>: site navigation, metadata, and theme.</li>
+<li><code>posts/_metadata.yml</code>: shared HTML presentation and execution settings.</li>
+<li><code>posts/&lt;slug&gt;/index.qmd</code>: post text, metadata, and R code.</li>
+</ul>
+<p>Each post should have a title, original publication date, a concise <code>description</code>, and one or more of these categories:</p>
+<ul>
+<li>Longitudinal models</li>
+<li>Trial design and power</li>
+<li>Biomarkers and prediction</li>
+<li>Missing data</li>
+<li>R and software</li>
+</ul>
+<p>Add <code>date-modified</code> when an update is published. Preserve the original <code>date</code>. Distinguish editorial updates from a fresh check of the analysis; record R and package versions when actually rerunning examples.</p>
+</section>
+<section id="preview-and-build" class="level2">
+<h2 class="anchored" data-anchor-id="preview-and-build">Preview and build</h2>
+<p>From the repository root, with Quarto and the required R packages installed:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> preview <span class="at">--to</span> html</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render <span class="at">--to</span> html</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The website is written to <code>docs/</code>. Review the rendered pages and <code>git diff</code> before committing the source and generated output through your usual GitHub Pages workflow.</p>
+<p>Posts use <code>freeze: true</code> to reuse saved computations during project renders when frozen output is available. This does not guarantee that a clean checkout can rebuild without R packages or data. Rendering an individual computational post can execute its R code; consult its setup chunk and data-access notes first.</p>
+<p>To refresh prose changes inside a computational post, render that post explicitly after checking its package and input requirements; <code>freeze: true</code> can otherwise reuse its previous executed document. For example:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render posts/gls-mmrm-missing-data/index.qmd <span class="at">--to</span> html</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render <span class="at">--to</span> html</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The outcome-performance post has a separate <code>reproduce.sh</code> workflow for model fits and simulations. It is not needed for routine biography, navigation, or metadata edits.</p>
+</section>
+<section id="optional-bitbucket-mirror" class="level2">
+<h2 class="anchored" data-anchor-id="optional-bitbucket-mirror">Optional Bitbucket mirror</h2>
+<p>The original mirror workflow can still be used:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode sh code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render <span class="at">--to</span> html <span class="at">--output-dir</span> docs-bitbucket <span class="at">--site-url</span> https://mdonohue.bitbucket.io</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Copy the rendered contents of <code>docs-bitbucket/</code> into the separate Bitbucket site repository and publish through its usual workflow.</p>
 
-# To build for GitHub:
 
-1. Edit quarto source in posts
-
-2. Render Locally: Run `quarto render` to generate the HTML files.
-
-3. Push to github 
-
-# To build for bitbucket:
-
-1. Edit quarto source in posts
-
-2. Render Locally: Run `quarto render --output-dir docs-bitbucket --site-url https://mdonohue.bitbucket.io` to generate the HTML files.
-
-3. Copy contents of `docs-bitbucket` to mdonohue.bitbucket.org repo
-
-4. Push to bitbucket
-
--->
-<section id="source-files-for-blog-posts" class="level1">
-<h1>Source files for blog posts</h1>
-<p>See files in <a href="https://github.com/mcdonohue/blog/tree/main/posts/" class="uri">https://github.com/mcdonohue/blog/tree/main/posts/</a></p>
-<p>Browse blog on <a href="https://mcdonohue.github.io/blog/" class="uri">https://mcdonohue.github.io/blog/</a></p>
-
-
+</section>
 </section>
 
 </main> <!-- /main -->

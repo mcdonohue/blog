@@ -1,12 +1,16 @@
 ---
 title: GLS, MMRM, and Power
 date: "2014-04-15"
-categories: [mixed-effects, MMRM, gls, lme, nlme, R, power, simulation]
-summary: Analytic and simulated power for MMRM with missing data.
+categories:
+- Longitudinal models
+- Trial design and power
+- R and software
+
+description: Analytic and simulated power for mixed models for repeated measures, with missing observations and worked examples in longpower.
 ---
 # Power for MMRM
 
-We use the power calculation formula of [Lu, Luo and Chen (2008)](http://dx.doi.org/10.2202/1557-4679.1098) for Mixed Models of Repeated Measures, which accomodates general missing data patterns. This formula is implemented in the [longpower](http://cran.r-project.org/web/packages/longpower/index.html) package. We also verify the formula with a simple simulation.
+We use the power calculation formula of [Lu, Luo and Chen (2008)](http://dx.doi.org/10.2202/1557-4679.1098) for Mixed Models of Repeated Measures, which accommodates general missing data patterns. This formula is implemented in the [longpower](http://cran.r-project.org/web/packages/longpower/index.html) package. We also verify the formula with a simple simulation.
 
 ## Load packages
 
@@ -49,7 +53,7 @@ power.mmrm(power=0.80, ra = retention, Ra=R, N=N, sigmaa = gls_sigma*gls_weights
 power.t.test(power=0.80, n = N/2*retention[4], sd = gls_sigma*gls_weights[4])
 ```
 
-The t-test delta is larger, which is expect given the conservative handling of the assumed retention rate. The MMRM makes use of partial informatin from dropouts.
+The t-test delta is larger, which is expected given the conservative handling of the assumed retention rate. The MMRM makes use of partial information from dropouts.
 
 ## Set up data for simulation
 

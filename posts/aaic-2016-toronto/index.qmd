@@ -1,8 +1,11 @@
 ---
 title: Cross-Validation of Optimized Composites for Preclinical Alzheimer’s
 date: "2016-07-25"
-categories: [AAIC2016, composites, cross-validation, preclincal AD]
-summary: Cross-validating optimized cognitive composites.
+categories:
+- Biomarkers and prediction
+- Trial design and power
+
+description: AAIC 2016 slides and a poster on cross-validation of optimized cognitive composites for preclinical Alzheimer's disease.
 ---
 
 ## Slides and poster from AAIC 2016, Toronto
